@@ -42,3 +42,9 @@
 > [Symbol Mappings](https://github.com/CryptoMF/frostybot-js/wiki/Symbol-Mappings)
 > 
 > [Notifications](https://github.com/CryptoMF/frostybot-js/wiki/Managing-Notifications)
+
+**Troubleshooting**
+
+> [FAQ](https://github.com/CryptoMF/frostybot-js/wiki/FAQ)
+> 
+> [Report a Bug](https://github.com/CryptoMF/frostybot-js/issues/new)
