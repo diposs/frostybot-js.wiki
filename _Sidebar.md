@@ -14,7 +14,7 @@
 
 **Using Frostybot**
 
-> [Using the Commandline (CLI)](https://github.com/CryptoMF/frostybot-js/wiki/Using-the-CLI)
+> [Using the Commandline](https://github.com/CryptoMF/frostybot-js/wiki/Using-the-CLI)
 > 
 > [Tradingview Webhooks](https://github.com/CryptoMF/frostybot-js/wiki/Using-Tradingview-Webhooks)
 > 
@@ -24,7 +24,7 @@
 
 > [Accounts](https://github.com/CryptoMF/frostybot-js/wiki/Account-Management)
 > 
-> Trading
+> [Trading](https://github.com/CryptoMF/frostybot-js/wiki/Trading)
 > 
 > *   [Exchange Information](https://github.com/CryptoMF/frostybot-js/wiki/Exchange-Information)
 > *   [Long and Short Orders](https://github.com/CryptoMF/frostybot-js/wiki/Long-and-Short-Orders)
