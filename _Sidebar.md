@@ -1,6 +1,6 @@
 **Introduction**
 
-> [Welcome to Frostybot](https://github.com/CryptoMF/frostybot-js/wiki/Introduction)
+> [Welcome to Frostybot](https://github.com/CryptoMF/frostybot-js/wiki)
 
 **Installation**
 
