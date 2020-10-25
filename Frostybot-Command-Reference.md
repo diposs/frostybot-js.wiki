@@ -223,7 +223,7 @@ These commands in the <i>trade</i> module are used for obtaining information fro
 These commands in the <i>trade</i> module are used for creating orders on the exchange, and includes commands such as long, short, buy, sell, close, takeprofit, stoploss, trailstop and cancel.
 
 #### <a name="trade_longshort"></a>Long and Short Commands
-The parameters for Long and Short commands are identical. The only difference is that, if you would like your orders to be limited orders, the price needs to be below market price for long and above market price for short orders. This affects the relative price parameters. For long orders you want the relative prices to start with "-" (below market price) and for short orders you want the relative prices to start with "+" (abve market price).
+The parameters for Long and Short commands are identical. The only difference is that, if you would like your orders to be limit orders, the price needs to be below market price for long and above market price for short orders. This affects the relative price parameters. For long orders you want the relative prices to start with "-" (below market price) and for short orders you want the relative prices to start with "+" (abve market price).
 > <table>
 >   <tr>
 >     <th>Command</th>
@@ -297,6 +297,77 @@ The parameters for Long and Short commands are identical. The only difference is
 
 
 #### <a name="trade_buysell"></a>Buy and Sell Commands
+The parameters for But and Sell commands are identical. The only difference is that, if you would like your orders to be limit orders, the price needs to be below market price for long and above market price for short orders. This affects the relative price parameters. For buy orders you want the relative prices to start with "-" (below market price) and for sell orders you want the relative prices to start with "+" (abve market price).
+> <table>
+>   <tr>
+>     <th>Command</th>
+>     <th>Description</th>
+>     <th>Parameter</th>
+>     <th>Required</th>
+>     <th>Description</th>
+>   </tr>
+>   <tr>
+>     <td rowspan=12 valign="top" align="center">trade:buy <i>or</i> trade:sell</td>
+>     <td rowspan=12 valign="top">Execute a buy or sell orders using the order size provided.</td>
+>   </tr>
+>   <tr>
+>     <td><b>stub</b></td>
+>     <td>Yes</td>
+>     <td>The account stub to use to connect to the exchange<br /><br /><b>Note:</b> If the stub is supplied in the command, such as <i>trade:&lt;stub&gt;:buy</i> or <i>trade:&lt;stub&gt;:sell</i>, then it is not required as a parameter</i></td>
+>   </tr>
+>   <tr>
+>     <td><b>symbol</b></td>
+>     <td>Yes</td>
+>     <td>The market symbol you want to trade</td>
+>   </tr>
+>   <tr>
+>     <td>base</td>
+>     <td rowspan=5>One of<br />these is<br />required</td>
+>     <td>Order size provided in the market's <i>base</i> currency. For example, if the symbol is ETH/BTC then this parameter would be the order size, measured in ETH</td>
+>   </tr>
+>   <tr>
+>     <td>quote</td>
+>     <td>Order size provided in the market's <i>quote</i> currency. For example, if the symbol is ETH/BTC then this parameter would be the order size, measured in BTC</td>
+>   </tr>
+>   <tr>
+>     <td>usd</td>
+>     <td>Order size provided in USD. For example, if the symbol is ETH/BTC then this parameter would be the order size, measured in USD. Frostybot will automatically use the BTC/USD or ETH/USD market information to calculate the order sizes.</td>
+>   </tr>
+>   <tr>
+>     <td>size</td>
+>     <td>Order size calculated in USD.<br /><ul><li><b>Absolute Size:</b> If size=500, then the order size will be $500</li><li><b>Factored Sizing:</b> If size=2x, then the order size will be calculated at double the current account balance.</li><li><b>Percentage Sizing:</b> If size=150%, then the order size will be calculated at 1.5 times the current account balance.</li></ul></td>
+>   </tr>
+>   <tr>
+>     <td>scale</td>
+>     <td>When provided, the current position size will be scaled by this value. For example, if scale=1.1, then the current position will be increased by 10%. If scale=0.9 then the current position size will be decreased by 10%.</td>
+>   </tr>
+>   <tr>
+>     <td>maxsize</td>
+>     <td>Recommended</td>
+>     <td>This parameter limits the maximum size that your position is allowed to grow to. This is especially useful when using pyramiding, to ensure that you do not accidentally go beyond your acceptable risk level.</td>
+>   </tr>
+>   <tr>
+>     <td>price</td>
+>     <td>No</td>
+>     <td>The price at which you would like the order to execute. If not provided, a market order will be executed at the current market price.<br />Price can be provided in a number of forms:<br /><ul><li><b>Absolute Value:</b> If price=8000, and the symbol is BTC/USD, then the order will be a limit order with a price of $8000</li><li><b>Relative Value</b>: If price=-0.5 and symbol=BTC/ETH, then the price will be 0.5 ETH <i>below</i> the current market price (for buy orders). If the price=+0.5 then the price will be 0.5 ETH <i>above</i> the current market price (for sell orders).</li><li><b>Relative Percentage:</b> If price=-1%, then the price will be calculated at 1% <i>below</i> the current market price (for buy orders). If price=+1%, then the price will be calculated at 1% <i>above</i> the current market price (for sell orders).</li></ul</td>
+>    </tr>
+>   <tr>
+>     <td>post</td>
+>     <td>No</td>
+>     <td>If post=true, the order(s) will be submitted to the exchange as "Post Only" orders</td>
+>   </tr>
+>   <tr>
+>     <td>ioc</td>
+>     <td>No</td>
+>     <td>If ioc=true, the order(s) will be submitted to the exchange as "Immediate or Cancel", also known as "Fill or Kill"</td>
+>   </tr>
+> </table>
+
+**Important Notes Regarding Buy and Sell Orders**
+* The sizing that you provide to the command is the size of the order, and not the size of the resulting position (as with Long and Short orders). For example, if you are already long $2000, and you enter a buy command with a size or $5000, then the command will issue a buy order for $5000, so that you will end up being long $7000.
+* If you are long $5000 and you enter a sell command for $2000, you will end up being long $3000.
+* Unlike long and short orders, if the position size decreases below zero, the position will be flipped between long and short. For example, if you are long $2000 and you enter a sell order for $5000, then the position will flip short and you will end up being short $3000.
+
 
 #### <a name="trade_layered"></a>Layered Orders
 
