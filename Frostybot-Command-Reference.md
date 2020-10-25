@@ -101,7 +101,7 @@ These commands in the <i>accounts</i> module are used for managing the exchange 
 
 ### <a name="info"></a>Exchange Information
 
-These commands in the <i>trade</i> module are used for obtaining information from the exchange about your current balances, positions, orders and markets.
+These commands in the <i>trade</i> module are used for obtaining information from the exchange about your current balances, markets, positions and orders.
 
 ##### <a name="info_balances"></a>Account Balances
 > 
@@ -186,6 +186,37 @@ These commands in the <i>trade</i> module are used for obtaining information fro
 >     <td>The market symbol you would like to get your position information for</td>
 >    </tr>
 > </table>
+
+##### <a name="info_orders"></a>Order Information
+> <table>
+>   <tr>
+>     <th>Command</th>
+>     <th>Description</th>
+>     <th>Parameter</th>
+>     <th>Required</th>
+>     <th>Description</th>
+>   </tr>
+>   <tr>
+>     <td rowspan=4>trade:orders</td>
+>     <td rowspan=4>Get a list of orders from the exchange</td>
+>   </tr>
+>   <tr>
+>     <td><b>stub</b></td>
+>     <td>Yes</td>
+>     <td>The account stub to use to connect to the exchange<br /><br /><b>Note:</b> If the stub is supplied in the command, such as <i>trade:&lt;stub&gt;:orders</i>, then it is not required as a parameter</i></td>
+>    </tr>
+>   <tr>
+>     <td><b>symbol</b></td>
+>     <td>Yes</td>
+>     <td>The market symbol for which you would like to retrieve orders.</td>
+>    </tr>
+>   <tr>
+>     <td><b>status</b></td>
+>     <td>No</td>
+>     <td>An optional parameter to retrieve orders with a specific status, for example status=open. Can be one of <i>"open"</i>, <i>"closed"</i> or <i>"cancelled"</i></td>
+>    </tr>
+> </table>
+
 
 ### <a name="trade"></a>Trading
 
