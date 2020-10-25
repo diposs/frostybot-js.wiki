@@ -22,26 +22,26 @@
 
 **Frostybot Command Reference**
 
-> [Accounts](https://github.com/CryptoMF/frostybot-js/wiki/Account-Management)
+> [Accounts](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#accounts)
 > 
-> [Trading](https://github.com/CryptoMF/frostybot-js/wiki/Trading)
+> [Trading](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#trade)
 > 
-> *   [Exchange Information](https://github.com/CryptoMF/frostybot-js/wiki/Exchange-Information)
-> *   [Long and Short Orders](https://github.com/CryptoMF/frostybot-js/wiki/Long-and-Short-Orders)
-> *   [Buy and Sell Orders](https://github.com/CryptoMF/frostybot-js/wiki/Buy-and-Sell-Orders)
-> *   [Layered Orders](https://github.com/CryptoMF/frostybot-js/wiki/Layered-Orders)
-> *   [Close Orders](https://github.com/CryptoMF/frostybot-js/wiki/Close-Orders)
-> *   [Stop Loss & Take Profit](https://github.com/CryptoMF/frostybot-js/wiki/Stop-Loss-and-Take-Profit-Orders)
-> *   [Trailing Stop Orders](https://github.com/CryptoMF/frostybot-js/wiki/Trailing-Stop-Orders)
-> *   [Cancelling Orders](https://github.com/CryptoMF/frostybot-js/wiki/Cancelling-Orders)
+> *   [Exchange Information](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#trade_info)
+> *   [Long and Short Orders](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#trade_longshort)
+> *   [Buy and Sell Orders](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#trade_buysell)
+> *   [Layered Orders](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#trade_layered)
+> *   [Close Orders](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#trade_close)
+> *   [Stop Loss & Take Profit](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#trade_sltp)
+> *   [Trailing Stop Orders](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#trade_ts)
+> *   [Cancelling Orders](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#trade_cancel)
 > 
-> [Cache Management](https://github.com/CryptoMF/frostybot-js/wiki/Cache-Management)
+> [Cache Management](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#cache)
 > 
-> [Whitelist](https://github.com/CryptoMF/frostybot-js/wiki/Whitelist-Management)
+> [Whitelist](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#whitelist)
 > 
-> [Symbol Mappings](https://github.com/CryptoMF/frostybot-js/wiki/Symbol-Mappings)
+> [Symbol Mappings](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#symbolmap)
 > 
-> [Notifications](https://github.com/CryptoMF/frostybot-js/wiki/Managing-Notifications)
+> [Notifications](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#notifications)
 
 **Troubleshooting**
 
