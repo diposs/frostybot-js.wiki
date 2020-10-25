@@ -5,7 +5,7 @@
 
 > REST, or REpresentational State Transfer, is an architectural style for providing standards between computer systems on the web, making it easier for systems to communicate with each other. REST-compliant systems, often called RESTful systems, are characterized by how they are stateless and separate the concerns of client and server. 
 > 
-> REST is a commonly-used method of providing integration between different systems. It is similar in function to a webhook, except where a webhook contains only a single endpoint (like /frostybot) and HTTP method (POST), REST uses separate endpoints for each data type and various HTTP method for each type of function.
+> REST is a commonly-used method of providing integration between different systems. It is similar in function to a webhook, except where a webhook contains only a single endpoint (like /frostybot) and HTTP method (POST), REST uses separate endpoints for each data type and various HTTP methods to perform operations on that data.
 > 
 > For example, using the **http://\<your static ip\>/rest/accounts** endpoint, you can perform multiple account actions in Frostybot by using different types of HTTP requests:
 > 
