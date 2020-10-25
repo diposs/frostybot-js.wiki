@@ -114,7 +114,7 @@ This page is a quick and dirty walkthrough to show you how to set up a Amazon Li
 
 > - You can copy/paste commands from this documentation directly into the console, which is quite handy when having to enter particularly long commands.
 > 
-> - If you would prefer to use an SSH client (such as [PuTTy](https://www.putty.org/)), instead of the web console, you will need to download and convert your AWS keys. There is a guide on how to do this [here]([Connecting to your Linux instance from Windows using PuTTY - Amazon Elastic Compute Cloud](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/putty.html)).
+> - If you would prefer to use an SSH client (such as [PuTTy](https://www.putty.org/)), instead of the web console, you will need to download and convert your AWS keys. There is a guide on how to do this [here](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/putty.html).
 > 
 > - If you do not type anything in the console for a while, the console will automatically disconnect from the server. If this happens, simply reconnect to the console as you did previously by clicking on the console button. 
 > 
@@ -122,4 +122,4 @@ This page is a quick and dirty walkthrough to show you how to set up a Amazon Li
 
 ---
 
-Continue to [Installing Frostybot]([Installing Frostybot · CryptoMF/frostybot-js Wiki · GitHub](https://github.com/CryptoMF/frostybot-js/wiki/Installing-Frostybot))
+Continue to [Installing Frostybot](https://github.com/CryptoMF/frostybot-js/wiki/Installing-Frostybot)
