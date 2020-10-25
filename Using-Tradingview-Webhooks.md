@@ -19,7 +19,7 @@
 > There are some things to take note of in the TradingView alert:
 > * The Webhook URL consists of your static IP address (the one you configured on Lightsail), as well as the /frostybot endpoint path, which is Frostybots webhook listener. So the URL you enter here should be http://\<your static ip\>/frostybot
 > * The alert message box in this example contains 2 commands. The first command will cancel any existing open orders on BTC-PERP, and the second command will create a market long order for $100 of BTC-PERP. Each command **must** be on a new line in the message box _(Note: the size=100 parameter in the screenshot is actually on the second line, but has been wrapped due to the command not fitting on a single line)_
-> * When using webhook commands, it is not necessary to add _frostybot_ in front of each command as you do on the CLI, because this is implied by using /frostybot in the webhook UR.
+> * When using webhook commands, it is not necessary to add _frostybot_ in front of each command as you do on the CLI, because this is implied by using /frostybot in the webhook URL.
 
 #### Advanced TradingView Pinescript Webhook Use Case
 > By using webhooks, anything in TradingView that triggers an alert can also be used to execute commands and submit orders to your exchange. In this way TradingView becomes your strategy engine, and Frostybot becomes your execution engine. Therefore, any strategy in TradingView can be executed on your exchange via Frostybot.
