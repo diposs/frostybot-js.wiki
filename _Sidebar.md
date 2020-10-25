@@ -6,7 +6,7 @@
 
 > [System Requirements](https://github.com/CryptoMF/frostybot-js/wiki/System-Requirements)
 > 
-> [AWS Lightsail VM](https://github.com/CryptoMF/frostybot-js/wiki/AWS-Lightsail)
+> [AWS Lightsail](https://github.com/CryptoMF/frostybot-js/wiki/AWS-Lightsail)
 > 
 > [Installing Frostybot](https://github.com/CryptoMF/frostybot-js/wiki/Installing-Frostybot)
 > 
