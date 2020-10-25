@@ -1,14 +1,14 @@
 ---
 
-**Create an Ubuntu Lightsail Instance on Amazon Web Services**
+#### Introduction
 
-This page is a quick and dirty walkthrough to show you how to set up a Amazon Lightsail Ubuntu VPS for use with Frostybot.  
-
-
+> This page is a quick and dirty walkthrough to show you how to set up a Amazon Lightsail Ubuntu server for use with Frostybot.  
 
 
 
-#### **Create and Amazon Lightsail Account**
+
+
+#### **Create an Amazon Lightsail Account**
 
 > You will need to signup at [Amazon Lightsail](https://lightsail.aws.amazon.com) (it's only about $3.50 per month).  
 > 
