@@ -64,8 +64,8 @@
 >     frostybot trade:myftxalgosub:long symbol=PRIV-PERP size=100 price=-1%,3%,10 stoptrigger=-5% profittrigger=+10% reduce=true
 >
 > **What this command is requesting Frostybot to do:**
-> * Use the account I have configured in Frostybot called _myftxacc_, in which I have configured the API keys for an FTX subaccount
-> * Create 10 buy orders, totalling $100 between 1% and 3% below current market price on the PRIV-PERP market on my FTX account
+> * Use the account I have configured in Frostybot called _myftxalgosub_, in which I have configured the API keys for an FTX subaccount
+> * Create 10 buy orders on the PRIV-PERP market, totalling $100, layered between 1% and 3% below the current market price
 > * In addition to that, place a stop market order at 5% below market price using a reduce-only order
 > * Place a take profit order, which is basically a reduce-only limit sell order, at 10% above the current market price. 
 > * This is a total of 12 orders, executed using only a single command
