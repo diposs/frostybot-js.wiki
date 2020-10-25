@@ -233,8 +233,8 @@ The parameters for Long and Short commands are identical. The only difference is
 >     <th>Description</th>
 >   </tr>
 >   <tr>
->     <td rowspan=11 valign="top" align="center">trade:long <i>or</i> trade:short</td>
->     <td rowspan=11 valign="top">Create a long <i>or</i> short order</td>
+>     <td rowspan=12 valign="top" align="center">trade:long <i>or</i> trade:short</td>
+>     <td rowspan=12 valign="top">Create a long <i>or</i> short order</td>
 >   </tr>
 >   <tr>
 >     <td><b>stub</b></td>
@@ -269,8 +269,8 @@ The parameters for Long and Short commands are identical. The only difference is
 >   </tr>
 >   <tr>
 >     <td>maxsize</td>
->     <td>Required if sizing is relative</td>
->     <td>When using positive relative sizing (beginning with +) to increase your position size, this parameter limits the maximum size that your position is allowed to grow to. This is especially useful when using pyramiding, to ensure that you do not accidentally go beyond your acceptable risk level.</td>
+>     <td>Recommended if sizing is relative</td>
+>     <td>When using relative sizing (beginning with +) to increase your position size, this parameter limits the maximum size that your position is allowed to grow to. This is especially useful when using pyramiding, to ensure that you do not accidentally go beyond your acceptable risk level.</td>
 >   </tr>
 >   <tr>
 >     <td>price</td>
