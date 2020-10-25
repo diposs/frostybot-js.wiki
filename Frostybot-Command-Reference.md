@@ -234,7 +234,7 @@ The parameters for Long and Short commands are identical. The only difference is
 >   </tr>
 >   <tr>
 >     <td rowspan=12 valign="top" align="center">trade:long <i>or</i> trade:short</td>
->     <td rowspan=12 valign="top">Execute the required buy or sell orders so that your resultant position size is equal to the provided sizing parameters.</td>
+>     <td rowspan=12 valign="top">Execute the required buy or sell orders so that your position size equals the provided sizing parameter.</td>
 >   </tr>
 >   <tr>
 >     <td><b>stub</b></td>
