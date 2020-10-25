@@ -55,3 +55,5 @@
 
 ***
 Continue to [REST API](https://github.com/CryptoMF/frostybot-js/wiki/REST-API)
+
+Continue to [Frostybot Command Reference](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference)
