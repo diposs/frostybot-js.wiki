@@ -223,6 +223,51 @@ These commands in the <i>trade</i> module are used for obtaining information fro
 These commands in the <i>trade</i> module are used for creating orders on the exchange, and includes commands such as long, short, buy, sell, close, takeprofit, stoploss, trailstop and cancel.
 
 ##### <a name="trade_longshort"></a>Long and Short Commands
+<b>NOTE: </b>You can only use **one** of the base, quote, usd, scale or size parameters. They cannot coexist in the same command as they would be in conflict with each other.
+> <table>
+>   <tr>
+>     <th>Command</th>
+>     <th>Description</th>
+>     <th>Parameter</th>
+>     <th>Required</th>
+>     <th>Description</th>
+>   </tr>
+>   <tr>
+>     <td rowspan=8>trade:long</td>
+>     <td rowspan=8>Create a long order</td>
+>   </tr>
+>   <tr>
+>     <td><b>stub</b></td>
+>     <td>Yes</td>
+>     <td>The account stub to use to connect to the exchange<br /><br /><b>Note:</b> If the stub is supplied in the command, such as <i>trade:&lt;stub&gt;:long</i>, then it is not required as a parameter</i></td>
+>    </tr>
+>   <tr>
+>     <td><b>symbol</b></td>
+>     <td>Yes</td>
+>     <td>The market symbol for which you would like to enter a long position</td>
+>    </tr>
+>   <tr>
+>     <td>base</td>
+>     <td rowspan=5>One of<br />these is<br />required</td>
+>     <td>Order size provided in the markets <i>base</i> currency. For example, if the symbol is ETH/BTC then this parameter would be the amount of ETH you would like to buy</td>
+>    </tr>
+>   <tr>
+>     <td>quote</td>
+>     <td>Order size provided in the markets <i>quote</i> currency. For example, if the symbol is ETH/BTC then this parameter would be the amount of BTC worth of ETH that you would like to buy</td>
+>    </tr>
+>   <tr>
+>     <td>usd</td>
+>     <td>Order size provided in USD. For example, if the symbol is ETH/BTC then this parameter would be the amount of USD worth of ETH that you would like to buy, using BTC. Frostybot will automatically use the BTC/USD market information to calculate this.</td>
+>    </tr>
+>   <tr>
+>     <td>size</td>
+>     <td>Order size calculated in USD.<br /><ul><li><b>Absolute Size:</b> If size=500, then the order size will be $500</li><li><b>Factored Sizing:</b> If size=2x, then the order size will be calculated at double the current account balance.</li><li><b>Percentage Sizing:</b> If size=150%, then the order size will be calculated at 1.5 times the current account balance.</li><li><b>Relative Sizing:</b> If size=+200 then the size will be calculated as the $position+$200. Conversely, if size=-200 then the size will be calculated as $position-$200.</li></ul></td>
+>    </tr>
+>   <tr>
+>     <td>scale</td>
+>     <td>When provided, the current position size will be scaled by this value. For example, if scale=1.1, then the current position will be increased by 10%. If scale=0.9 then the current position size will be decreased by 10%.</td>
+>    </tr>
+> </table>
 
 ##### <a name="trade_buysell"></a>Buy and Sell Commands
 
