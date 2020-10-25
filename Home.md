@@ -9,3 +9,6 @@ Use the menu on the right to navigate the various sections of this documentation
 
 
 If you have further questions regarding Frostybot, please join our [FrostyBot Discord Server](https://discord.gg/yK4U93s), where there is a community of users ready and willing to assist.
+
+***
+Continue to [System Requirements](https://github.com/CryptoMF/frostybot-js/wiki/System-Requirements)
