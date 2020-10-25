@@ -32,6 +32,74 @@
 
 #### <a name="accounts"></a>Account Management
 
+>
+> These commands are used for managing the exchange accounts configured in Frostybot
+>
+> <table>
+>   <tr>
+>     <th>Command</th>
+>     <th>Description</th>
+>     <th>Parameter</th>
+>     <th>Required</th>
+>     <th>Description</th>
+>   </tr>
+>   <tr>
+>     <td rowspan=7>accounts:add</td>
+>     <td rowspan=7>Add a new account stub to Frostybot</td>
+>    </tr>
+>    <tr>
+>     <td><b>stub<b/></td>
+>     <td>Yes</td>
+>     <td>The stub for the account. Should be short, lowercase and should not contain any spaces or special characters</td>
+>    </tr>
+>    <tr>
+>     <td><b>exchange</b></td>
+>     <td>Yes</td>
+>     <td>The exchange to connect to. Can be one of <i>"ftx"</i>, <i>"deribit"</i>, <i>"binance"</i>, or <i>"bitmex"</i></td>
+>    </tr>
+>    <tr>
+>     <td><b>apikey</b></td>
+>     <td>Yes</td>
+>     <td>The API key to use to connect to the exchange</td>
+>    </tr>
+>    <tr>
+>     <td><b>secret</b></td>
+>     <td>Yes</td>
+>     <td>The API secret to use to connect to the exchange</td>
+>    </tr>
+>    <tr>
+>     <td>description</td>
+>     <td>No</td>
+>     <td>An optional informative description for this exchange</td>
+>    </tr>
+>    <tr>
+>     <td>type</td>
+>     <td>Only for Binance</td>
+>     <td>When exchange=binance, then this paramter must be provided to tell Frostybot which Binance exchange to connect to. Must be one of <i>"spot"</i> or <i>"futures"</i></td>
+>    </tr>
+>   <tr>
+>     <td>accounts:get</td>
+>     <td>Retrieve an account from Frostybot. <br /><i>Note: The API key and secret are redacted for security reasons.</i></td>
+>     <td><b>stub<b/></td>
+>     <td>Yes</td>
+>     <td>The account stub to retrieve</td>
+>    </tr>
+>   <tr>
+>     <td>accounts:test</td>
+>     <td>Test the API key and secret to ensure that you are able to connect to the exchange</td>
+>     <td><b>stub<b/></td>
+>     <td>Yes</td>
+>     <td>The account stub to test</td>
+>    </tr>
+>   <tr>
+>     <td>accounts:delete</td>
+>     <td>Delete account stub from Frostybot</td>
+>     <td><b>stub<b/></td>
+>     <td>Yes</td>
+>     <td>The account stub to delete</td>
+>    </tr>
+> </table>
+
 #### <a name="trade"></a>Trading and Exchange Information
 
 ##### <a name="trade_info"></a>Exchange Information 
