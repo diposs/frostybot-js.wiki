@@ -297,7 +297,7 @@ The parameters for Long and Short commands are identical. The only difference is
 
 
 #### <a name="trade_buysell"></a>Buy and Sell Commands
-The parameters for But and Sell commands are identical. The only difference is that, if you would like your orders to be limit orders, the price needs to be below market price for long and above market price for short orders. This affects the relative price parameters. For buy orders you want the relative prices to start with "-" (below market price) and for sell orders you want the relative prices to start with "+" (abve market price).
+The parameters for Buy and Sell commands are identical. The only difference is that, if you would like your orders to be limit orders, the price needs to be below market price for long and above market price for short orders. This affects the relative price parameters. For buy orders you want the relative prices to start with "-" (below market price) and for sell orders you want the relative prices to start with "+" (abve market price).
 > <table>
 >   <tr>
 >     <th>Command</th>
