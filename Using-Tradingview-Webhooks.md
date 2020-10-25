@@ -52,3 +52,6 @@
 > 
 >     frostybot symbolmap:add exchange=ftx symbol=LINKPERP mapping=LINK-PERP
 > 
+
+***
+Continue to [REST API](https://github.com/CryptoMF/frostybot-js/wiki/Using-the-REST-API)
