@@ -103,6 +103,24 @@ These commands in the <i>accounts</i> module are used for managing the exchange 
 
 These commands in the <i>trade</i> module are used for obtaining information from the exchange about your current balances, positions, orders and markets.
 
+##### <a name="info_balancess"></a>Account Balances
+> 
+> <table>
+>   <tr>
+>     <th>Command</th>
+>     <th>Description</th>
+>     <th>Parameter</th>
+>     <th>Required</th>
+>     <th>Description</th>
+>   </tr>
+>   <tr>
+>     <td>trade:balances</td>
+>     <td>Get current equity balances from the exchange</td>
+>     <td><b>stub</b></td>
+>     <td>Yes</td>
+>     <td>The account stub to use to connect to the exchange.<br /><i>Note: If the stub is supplied in the command, it is not required as a parameter</i></td>
+>    </tr>
+> </table>
 
 ##### <a name="info_markets"></a>Market Information 
 > 
@@ -119,7 +137,7 @@ These commands in the <i>trade</i> module are used for obtaining information fro
 >     <td>Get a list of markets supported by this exchange</td>
 >     <td><b>stub</b></td>
 >     <td>Yes</td>
->     <td>The account stub to use to connect to the exchange.<br /><i>Note: If the stub is supplied in the command, it is not required as a parameter</i></td>
+>     <td>The account stub to use to connect to the exchange.<br />Note: If the stub is supplied in the command, such as <i>trade:&lt;stub&gt;:balances</i>, then it is not required as a parameter</td>
 >    </tr>
 >   <tr>
 >     <td rowspan=3>trade:market</td>
