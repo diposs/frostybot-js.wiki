@@ -1,6 +1,6 @@
 ---
 
-#### <a name="structure">Command Structure
+### <a name="structure">Command Structure
 
 > Each Frostybot command consists of the command, along with required and optional parameters for the command. Commands can be given to Frostyot in both inline format, and JSON format.
 > 
@@ -30,7 +30,7 @@
 > In this reference manual we will list each command available in Frostybot, along with the parameters that are required or optional.
 
 
-#### <a name="accounts"></a>Account Management
+### <a name="accounts"></a>Account Management
 
 >
 > These commands in the accounts module are used for managing the exchange accounts configured in Frostybot
@@ -100,12 +100,12 @@
 >    </tr>
 > </table>
 
-#### <a name="trade"></a>Trading and Exchange Information
+### <a name="info"></a>Exchange Information
 >
-> These commands in the trade module are used for obtaining information from the exchange about your current balances, positions, orders and markets. This module is also resposible for all the the trading commands, such as long, short, buy, sell, close, takeprofit, stoploss, trailstop and cancel.
+> These commands in the trade module are used for obtaining information from the exchange about your current balances, positions, orders and markets.
 >
 
-##### <a name="trade_info"></a>Exchange Information 
+##### <a name="info_markets"></a>Market Information 
 > <table>
 >   <tr>
 >     <th>Command</th>
@@ -135,7 +135,17 @@
 >     <td>Yes</td>
 >     <td>The market symbol you would like to retrieve information for</td>
 >    </tr>
+> </table>
+
+##### <a name="info_positions"></a>Open Positions 
+> <table>
 >   <tr>
+>     <th>Command</th>
+>     <th>Description</th>
+>     <th>Parameter</th>
+>     <th>Required</th>
+>     <th>Description</th>
+>   </tr>>   <tr>
 >     <td>trade:positions</td>
 >     <td>Get a list of current open positions from the exchange</td>
 >     <td><b>stub</b></td>
@@ -158,6 +168,11 @@
 >    </tr>
 > </table>
 
+### <a name="trade"></a>Trading
+>
+> These commands in the trade module are used for creating orders on the exchange, and includes commands such as long, short, buy, sell, close, takeprofit, stoploss, trailstop and cancel.
+>
+
 ##### <a name="trade_longshort"></a>Long and Short Commands
 
 ##### <a name="trade_buysell"></a>Buy and Sell Commands
@@ -175,13 +190,13 @@
 
 
 
-#### <a name="cache"></a>Cache Management
+### <a name="cache"></a>Cache Management
 
-#### <a name="whitelist"></a>Whitelist
+### <a name="whitelist"></a>Whitelist
 
-#### <a name="symbolmap"></a>Symbol Mappings
+### <a name="symbolmap"></a>Symbol Mappings
 
-#### <a name="notifications"></a>Notifications
+### <a name="notifications"></a>Notifications
 
 
 
