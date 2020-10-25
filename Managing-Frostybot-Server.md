@@ -26,7 +26,7 @@
 
 #### Starting the Frostybot Server in Foreground Debug Mode
 
-> If you are trying to track down a bug, and would like to see the live output from the server, you can start the server in foreground mode. Note that if you are disconnect from the server while in the mode, the Frostybot server will **not** continue to run in the background.
+> If you are trying to track down a bug, and would like to see the live output from the server, you can start the server in foreground mode. Note that if you get disconnected from the server while in the mode, the Frostybot server will **not** continue to run in the background.
 > 
 > ```
 > frostybot debug
