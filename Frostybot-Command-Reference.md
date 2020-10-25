@@ -32,7 +32,7 @@
 
 ### <a name="accounts"></a>Account Management
 
-These commands in the accounts module are used for managing the exchange accounts configured in Frostybot
+These commands in the <i>accounts</i> module are used for managing the exchange accounts configured in Frostybot
 
 > <table>
 >   <tr>
@@ -101,7 +101,7 @@ These commands in the accounts module are used for managing the exchange account
 
 ### <a name="info"></a>Exchange Information
 
-These commands in the trade module are used for obtaining information from the exchange about your current balances, positions, orders and markets.
+These commands in the <i>trade</i> module are used for obtaining information from the exchange about your current balances, positions, orders and markets.
 
 
 ##### <a name="info_markets"></a>Market Information 
@@ -171,7 +171,7 @@ These commands in the trade module are used for obtaining information from the e
 
 ### <a name="trade"></a>Trading
 
-These commands in the trade module are used for creating orders on the exchange, and includes commands such as long, short, buy, sell, close, takeprofit, stoploss, trailstop and cancel.
+These commands in the <i>trade</i> module are used for creating orders on the exchange, and includes commands such as long, short, buy, sell, close, takeprofit, stoploss, trailstop and cancel.
 
 ##### <a name="trade_longshort"></a>Long and Short Commands
 
