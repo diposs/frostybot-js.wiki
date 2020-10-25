@@ -232,8 +232,8 @@ These commands in the <i>trade</i> module are used for creating orders on the ex
 >     <th>Description</th>
 >   </tr>
 >   <tr>
->     <td rowspan=11>trade:long</td>
->     <td rowspan=11>Create a long order</td>
+>     <td rowspan=11 valign="top">trade:long</td>
+>     <td rowspan=11 valign="top">Create a long order</td>
 >   </tr>
 >   <tr>
 >     <td><b>stub</b></td>
@@ -269,7 +269,7 @@ These commands in the <i>trade</i> module are used for creating orders on the ex
 >   <tr>
 >     <td>price</td>
 >     <td>No</td>
->     <td>The price at which you would like the order to execute. If not provided, a market order will be executed at the current market price.<br />Price can be provided in a number of forms:<br /><ul><li><b>Absolute Value:</b> If price=8000, and the symbol is BTC/USD, then the order will be a limit order with a price of $8000</li><li><b>Relative Value</b>: If price=-0.5 and symbol=BTC/ETH, then the price will be 0.5 ETH below the current market price.</li><li><b>Relative Percentage:</b> If price=-1%, then the price will be calculated at 1% below the current market price.</li><li><b>Layered Absolute:</b> If price=8000,8100,5 then 5 orders will be created, equally space between $8000 and $8100</li><li><b>Layered Relative:</b> If price=-10,80,6 then 6 orders will be created, equally spaced between $10 and $80 below market price.</li><li><b>Layered Relative Percentage:</b> If price=-1%,5%,10 then 10 orders will be created, equally spaced between 1% and 5% below current market price.</li></ul</td>
+>     <td>The price at which you would like the order to execute. If not provided, a market order will be executed at the current market price.<br />Price can be provided in a number of forms:<br /><ul><li><b>Absolute Value:</b> If price=8000, and the symbol is BTC/USD, then the order will be a limit order with a price of $8000</li><li><b>Relative Value</b>: If price=-0.5 and symbol=BTC/ETH, then the price will be 0.5 ETH below the current market price.</li><li><b>Relative Percentage:</b> If price=-1%, then the price will be calculated at 1% below the current market price.</li><li><b>Layered Absolute:</b> If price=8000,8100,5 then 5 orders will be created, equally spaced between $8000 and $8100</li><li><b>Layered Relative:</b> If price=-10,80,6 then 6 orders will be created, equally spaced between $10 and $80 below market price.</li><li><b>Layered Relative Percentage:</b> If price=-1%,5%,10 then 10 orders will be created, equally spaced between 1% and 5% below current market price.</li></ul</td>
 >    </tr>
 >   <tr>
 >     <td>post</td>
