@@ -9,7 +9,7 @@
   
   _**Note:** Frostybot is developed in Node-JS, and should be able to run on Windows or another distribution of Linux.  However, if you choose to do this, please note that we will not be able to provide any support._
 
-- A public **static** IP address. Since Frostybot will be receiving webhooks, it is important that the IP address remains static. This is also covered in the AWS Lightsail tutotial above.
+- A public **static** IP address. Since Frostybot will be receiving webhooks, it is important that the IP address remains static. This is also covered in the AWS Lightsail tutortial above.
 
 
 
