@@ -43,7 +43,7 @@
 > 
 > Now, all that is needed in the alert configuration is this:
 > 
-> ![](https://i.imgur.com/U2JIuGg.png)
+> ![](https://i.imgur.com/L9QPugZ.png)
 > 
 > If used innovatively, this can be an extremely powerful feature to give you granular control over your exchange orders directly from Pinescript. The possibilities are endless!
 
