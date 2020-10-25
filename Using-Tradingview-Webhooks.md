@@ -1,7 +1,7 @@
 
 ***
 
-#### Introduction to using Webhooks
+#### Introduction to Webhooks
 
 > Firstly, it is wothwhile knowing exactly what a webhook is. A webhook is a method of exchanging data and events across different websites. Webhooks are often created by users who are not even affiliated with the websites involved in the data exchange. 
 > A webhook typically consists of 3 main features:
