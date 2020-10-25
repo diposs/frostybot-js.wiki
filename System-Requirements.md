@@ -17,4 +17,4 @@ If you would prefer to use Docker, the latest Frostybot-JS can be found at frost
 
 
 ***
-Continue to [Installing Frostybot](https://github.com/CryptoMF/frostybot-js/wiki/Installing-Frostybot)
+Continue to [IAWS Lightsail Guide](https://github.com/CryptoMF/frostybot-js/wiki/AWS-Lightsail)
