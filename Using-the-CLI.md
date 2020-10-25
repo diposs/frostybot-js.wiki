@@ -91,3 +91,5 @@
 ***
 Continue to [Tradingview Webhooks](https://github.com/CryptoMF/frostybot-js/wiki/Using-Tradingview-Webhooks)
 
+Continue to [Frostybot Command Reference](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference)
+
