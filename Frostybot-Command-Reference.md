@@ -1,6 +1,6 @@
 ---
 
-#### Command Structure
+#### <a name="structure">Command Structure
 
 > Each Frostybot command consists of the command, along with required and optional parameters for the command. Commands can be given to Frostyot in both inline format, and JSON format.
 
