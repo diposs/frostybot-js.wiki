@@ -4,8 +4,7 @@
 
 **Installation**
 
-[System Requirements](https://github.com/CryptoMF/frostybot-js/wiki/System-Requirements)
-
+* [System Requirements](https://github.com/CryptoMF/frostybot-js/wiki/System-Requirements)
 * [AWS Lightsail](https://github.com/CryptoMF/frostybot-js/wiki/AWS-Lightsail)
 * [Installing Frostybot](https://github.com/CryptoMF/frostybot-js/wiki/Installing-Frostybot)
 * [Managing the Frostybot Server](https://github.com/CryptoMF/frostybot-js/wiki/Managing-Frostybot-Server)
@@ -40,6 +39,5 @@
 
 **Troubleshooting**
 
-> [FAQ](https://github.com/CryptoMF/frostybot-js/wiki/FAQ)
-> 
-> [Report a Bug](https://github.com/CryptoMF/frostybot-js/issues/new)
+* [FAQ](https://github.com/CryptoMF/frostybot-js/wiki/FAQ)
+* [Report a Bug](https://github.com/CryptoMF/frostybot-js/issues/new)
