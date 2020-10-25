@@ -268,6 +268,11 @@ The parameters for Long and Short commands are identical. The only difference is
 >     <td>When provided, the current position size will be scaled by this value. For example, if scale=1.1, then the current position will be increased by 10%. If scale=0.9 then the current position size will be decreased by 10%.</td>
 >   </tr>
 >   <tr>
+>     <td>maxsize</td>
+>     <td>If sizing is relative</td>
+>     <td>When using positive relative sizing (beginning with +) to increase your position size, this parameter limits the maximum size that your position is allowed to grow to. This is especially useful when using pyramiding, to ensure that you do not accidentally go beyond your acceptable risk level.</td>
+>   </tr>
+>   <tr>
 >     <td>price</td>
 >     <td>No</td>
 >     <td>The price at which you would like the order to execute. If not provided, a market order will be executed at the current market price.<br />Price can be provided in a number of forms:<br /><ul><li><b>Absolute Value:</b> If price=8000, and the symbol is BTC/USD, then the order will be a limit order with a price of $8000</li><li><b>Relative Value</b>: If price=-0.5 and symbol=BTC/ETH, then the price will be 0.5 ETH <i>below</i> the current market price (for long orders). If the price=+0.5 then the price will be 0.5 ETH <i>above</i> the current market price (for short orders).</li><li><b>Relative Percentage:</b> If price=-1%, then the price will be calculated at 1% <i>below</i> the current market price (for long orders). If price=+1%, then the price will be calculated at 1% <i>above</i> the current market price (for short orders).</li><li><b>Layered Absolute:</b> If price=8000,8100,5 then 5 orders will be created, equally spaced between $8000 and $8100</li><li><b>Layered Relative:</b> If price=-10,80,6 then 6 orders will be created, equally spaced between $10 and $80 <i>below</i> market price (for long orders). If price=+10,80,6 then 6 orders will be created, equally spaced between $10 and $80 <i>above</i> market price (for short orders).</li><li><b>Layered Relative Percentage:</b> If price=-1%,5%,10 then 10 orders will be created, equally spaced between 1% and 5% <i>below</i> current market price (for long orders). If price=+1%,5%,10 then 10 orders will be created, equally spaced between 1% and 5% <i>above</i> current market price (for short orders).</li></ul</td>
