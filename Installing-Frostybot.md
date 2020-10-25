@@ -4,7 +4,7 @@
 
 > In order to assist you with installing NodeJS and Frostybot, we have created an install script to automate the process. To use this script, connect to your server's console and run the following commands (Note: You can copy/paste the commands below directly into the console):
 > 
->     curl -sk https://frostybot.s3.eu-west-3.amazonaws.com/install -o /tmp/install.sh  
+>     curl -sk https://tinyurl.com/frostbot-js -o /tmp/install.sh  
 >     sudo chmod +x /tmp/install.sh  
 >     sudo /tmp/install.sh
 > 
