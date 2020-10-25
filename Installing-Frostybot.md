@@ -1,6 +1,6 @@
 ---
 
-#### **Installing Frostybot Using the Install Script**
+#### Installing Frostybot Using the Install Script
 
 In order to assist you with installing NodeJS and Frostybot, we have created an install script to automate the process. To use this script, connect to your server's console and run the following commands (Note: You can copy/paste the commands below directly into the console):
 
@@ -12,7 +12,7 @@ In order to assist you with installing NodeJS and Frostybot, we have created an 
 
 
 
-**Installing Frostybot Manually**
+#### Installing Frostybot Manually
 
 If you would prefer to not use the install script, you can use the following commands to manually install Frostybot:
 
@@ -34,7 +34,7 @@ If you would prefer to not use the install script, you can use the following com
 
 
 
-**Using Our Docker Image**
+#### Using Our Docker Image
 
 If you would prefer not to install Frostybot at all, simply use our docker image which is built from the latest frostybot-js code. 
 
@@ -45,3 +45,7 @@ If you would prefer not to install Frostybot at all, simply use our docker image
 To connect to your Frostybot container, use docker exec like this:
 
 > docker exec -it frostybot "/bin/bash"
+
+
+***
+Continue to [Managing Frostybot Server](https://github.com/CryptoMF/frostybot-js/wiki/Managing-Frostybot-Server)
