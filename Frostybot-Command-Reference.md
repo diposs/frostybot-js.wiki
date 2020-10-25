@@ -354,12 +354,12 @@ The parameters for Buy and Sell commands are identical. The only difference is t
 >   <tr>
 >     <td>post</td>
 >     <td>No</td>
->     <td>If post=true, the order(s) will be submitted to the exchange as "Post Only" orders</td>
+>     <td>If post=true, the order will be submitted to the exchange as "Post Only" orders</td>
 >   </tr>
 >   <tr>
 >     <td>ioc</td>
 >     <td>No</td>
->     <td>If ioc=true, the order(s) will be submitted to the exchange as "Immediate or Cancel", also known as "Fill or Kill"</td>
+>     <td>If ioc=true, the order will be submitted to the exchange as "Immediate or Cancel", also known as "Fill or Kill"</td>
 >   </tr>
 > </table>
 
@@ -369,6 +369,57 @@ The parameters for Buy and Sell commands are identical. The only difference is t
 * Unlike long and short orders, if the position size decreases below zero, the position will be flipped between long and short. For example, if you are long $2000 and you enter a sell order for $5000, then the position will flip short and you will end up being short $3000.
 
 #### <a name="trade_close"></a>Close Orders
+Close orders are used to reduce your position size or close it entirely.
+> <table>
+>   <tr>
+>     <th>Command</th>
+>     <th>Description</th>
+>     <th>Parameter</th>
+>     <th>Required</th>
+>     <th>Description</th>
+>   </tr>
+>   <tr>
+>     <td rowspan=12 valign="top" align="center">trade:close</td>
+>     <td rowspan=12 valign="top">Reduce position size or close it entirely.</td>
+>   </tr>
+>   <tr>
+>     <td><b>stub</b></td>
+>     <td>Yes</td>
+>     <td>The account stub to use to connect to the exchange<br /><br /><b>Note:</b> If the stub is supplied in the command, such as <i>trade:&lt;stub&gt;:close</i>, then it is not required as a parameter</i></td>
+>   </tr>
+>   <tr>
+>     <td><b>symbol</b></td>
+>     <td>Yes</td>
+>     <td>The market symbol you want to trade</td>
+>   </tr>
+>   <tr>
+>     <td>base</td>
+>     <td rowspan=4>If none of these is provided, the entire position will be closed</td>
+>     <td>Order size provided in the market's <i>base</i> currency. For example, if the symbol is ETH/BTC then this parameter would be the order size, measured in ETH</td>
+>   </tr>
+>   <tr>
+>     <td>quote</td>
+>     <td>Order size provided in the market's <i>quote</i> currency. For example, if the symbol is ETH/BTC then this parameter would be the order size, measured in BTC</td>
+>   </tr>
+>   <tr>
+>     <td>usd</td>
+>     <td>Order size provided in USD. For example, if the symbol is ETH/BTC then this parameter would be the order size, measured in USD. Frostybot will automatically use the BTC/USD or ETH/USD market information to calculate the order sizes.</td>
+>   </tr>
+>   <tr>
+>     <td>size</td>
+>     <td>Order size calculated in USD.<br /><ul><li><b>Absolute Size:</b> If size=500, then the current position will be reduce by $500</li><li><b>Percentage Sizing:</b> If size=15%, then the currennt position size will be reduced by 15%. If size=100% then the current position will be closed entirely.</li></ul></td>
+>   </tr>
+>   <tr>
+>     <td>price</td>
+>     <td>No</td>
+>     <td>The price at which you would like the order to execute. If not provided, a market order will be executed at the current market price.<br />Price can be provided in a number of forms:<br /><ul><li><b>Absolute Value:</b> If price=8000, and the symbol is BTC/USD, then the order will be a limit order with a price of $8000</li><li><b>Relative Value</b>: If price=-0.5 and symbol=BTC/ETH, then the price will be 0.5 ETH <i>below</i> the current market price. If the price=+0.5 then the price will be 0.5 ETH <i>above</i> the current market price.</li><li><b>Relative Percentage:</b> If price=-1%, then the price will be calculated at 1% <i>below</i> the current market price. If price=+1%, then the price will be calculated at 1% <i>above</i> the current market price.</li></ul</td>
+>    </tr>
+>   <tr>
+>     <td>reduce</td>
+>     <td>No</td>
+>     <td>If reduce=true, the order will be submitted to the exchange as "Reduce Only"</td>
+>   </tr>
+> </table>
 
 #### <a name="trade_sltp"></a>Stop Loss and Take Profit Orders
 
