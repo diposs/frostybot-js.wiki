@@ -37,7 +37,7 @@
 >
 > By using some custom PineScript, and TradingView's [strategy alerts](https://www.tradingview.com/support/solutions/43000481368-strategy-alerts/) feature. We can inject Frostybot commands into the strategy alert, thereby requiring only a single alert to execute all 5 of these order types.
 > 
-> Here is an example Pinescript snippet on how to use the alert_message strategy parameter to tell Frostybot what to do via the strategy alert:
+> Here is an example Pinescript snippet on how to use the _alert_message_ strategy parameter to tell Frostybot what to do via the _{{strategy.order.alert_message}}_ strategy alert variable:
 > 
 > ![](https://i.imgur.com/B8xvNx9.png)
 > 
