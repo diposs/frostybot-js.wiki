@@ -22,6 +22,8 @@
 
 **Frostybot Command Reference**
 
+> [Command Structure](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#structure)
+> 
 > [Accounts](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#accounts)
 > 
 > [Trading](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#trade)
