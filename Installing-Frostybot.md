@@ -12,8 +12,6 @@
 > 
 >     sudo tail -f /tmp/install.log
 
-#### 
-
 #### Installing Frostybot Manually
 
 > If you would prefer to not use the install script, you can use the following commands to manually install Frostybot:
