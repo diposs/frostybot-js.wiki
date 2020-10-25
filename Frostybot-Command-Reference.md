@@ -103,7 +103,7 @@ These commands in the <i>accounts</i> module are used for managing the exchange 
 
 These commands in the <i>trade</i> module are used for obtaining information from the exchange about your current balances, markets, positions and orders.
 
-##### <a name="info_balances"></a>Account Balances
+#### <a name="info_balances"></a>Account Balances
 > 
 > <table>
 >   <tr>
@@ -122,7 +122,7 @@ These commands in the <i>trade</i> module are used for obtaining information fro
 >    </tr>
 > </table>
 
-##### <a name="info_markets"></a>Market Information 
+#### <a name="info_markets"></a>Market Information 
 > 
 > <table>
 >   <tr>
@@ -155,7 +155,7 @@ These commands in the <i>trade</i> module are used for obtaining information fro
 >    </tr>
 > </table>
 
-##### <a name="info_positions"></a>Open Positions 
+#### <a name="info_positions"></a>Open Positions 
 > <table>
 >   <tr>
 >     <th>Command</th>
@@ -187,7 +187,7 @@ These commands in the <i>trade</i> module are used for obtaining information fro
 >    </tr>
 > </table>
 
-##### <a name="info_orders"></a>Order Information
+#### <a name="info_orders"></a>Order Information
 > <table>
 >   <tr>
 >     <th>Command</th>
@@ -222,7 +222,7 @@ These commands in the <i>trade</i> module are used for obtaining information fro
 
 These commands in the <i>trade</i> module are used for creating orders on the exchange, and includes commands such as long, short, buy, sell, close, takeprofit, stoploss, trailstop and cancel.
 
-##### <a name="trade_longshort"></a>Long and Short Commands
+#### <a name="trade_longshort"></a>Long and Short Commands
 The parameters for Long and Short commands are identical. The only difference is that, if you would like your orders to be limited orders, the price needs to be below market price for long and above market price for short orders. This affects the relative price parameters. For long orders you want the relative prices to start with "-" (below market price) and for short orders you want the relative prices to start with "+" (abve market price).
 > <table>
 >   <tr>
@@ -296,17 +296,17 @@ The parameters for Long and Short commands are identical. The only difference is
 * If you are long and you execute a short command, only then will your position will be flipped so that you are short the requested size, and vice versa for flips from short to long. For example, if you are long $2000, and you enter a short command with a size of $5000, then a sell order of $7000 will be executed so that you are flipped short and the resulting position size equals the requested size of $5000. 
 
 
-##### <a name="trade_buysell"></a>Buy and Sell Commands
+#### <a name="trade_buysell"></a>Buy and Sell Commands
 
-##### <a name="trade_layered"></a>Layered Orders
+#### <a name="trade_layered"></a>Layered Orders
 
-##### <a name="trade_close"></a>Close Orders
+#### <a name="trade_close"></a>Close Orders
 
-##### <a name="trade_sltp"></a>Stop Loss and Take Profit Orders
+#### <a name="trade_sltp"></a>Stop Loss and Take Profit Orders
 
-##### <a name="trade_ts"></a>Trailing Stop Orders (FTX Only)
+#### <a name="trade_ts"></a>Trailing Stop Orders (FTX Only)
 
-##### <a name="trade_cancel"></a>Cancelling Orders
+#### <a name="trade_cancel"></a>Cancelling Orders
 
 
 
