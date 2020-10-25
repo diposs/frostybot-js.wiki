@@ -8,6 +8,14 @@
 > frostybot start
 > ```
 
+#### Autostart Frostybot when the Server Reboots
+
+> If you would like Frostybot to start automatically when the server reboots, use this command:
+> 
+> ```
+> frostybot autostart
+> ```
+
 #### Checking the Status of the Frostybot Server
 
 > If you need to know the current status of the Frostybot server, simply issue the following command:
