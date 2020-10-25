@@ -269,7 +269,7 @@ The parameters for Long and Short commands are identical. The only difference is
 >   </tr>
 >   <tr>
 >     <td>maxsize</td>
->     <td>If sizing is relative</td>
+>     <td>Required if sizing is relative</td>
 >     <td>When using positive relative sizing (beginning with +) to increase your position size, this parameter limits the maximum size that your position is allowed to grow to. This is especially useful when using pyramiding, to ensure that you do not accidentally go beyond your acceptable risk level.</td>
 >   </tr>
 >   <tr>
