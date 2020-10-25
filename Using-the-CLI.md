@@ -54,7 +54,7 @@
 >     frostybot accounts:delete stub=<stub>
 >
 #### Demonstration
-> Now, let's do a small demo to show you the power of the Frostybot CLI:
+> Now, let's do a small demo to show you the power of the Frostybot CLI
 >
 > Firstly, we stop the Frostybot server and restart it in debug mode. This will allow us to see the live output of the log:
 > ![](https://i.imgur.com/98aOw6o.png)
