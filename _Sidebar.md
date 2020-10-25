@@ -26,9 +26,15 @@
 > 
 > [Accounts](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#accounts)
 > 
+> [Exchange Information](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#info)
+> 
+> *   [Account Balances](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#info_balances)
+> *   [Market Information](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#info_markets)
+> *   [Open Positions](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#info_positions)
+> *   [Order Information](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#info_orders)
+> 
 > [Trading](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#trade)
 > 
-> *   [Exchange Information](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#trade_info)
 > *   [Long and Short Orders](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#trade_longshort)
 > *   [Buy and Sell Orders](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#trade_buysell)
 > *   [Layered Orders](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#trade_layered)
