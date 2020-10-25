@@ -4,19 +4,59 @@
 #### Using the Command Line Interface (CLI)
 
 > You'll most like only use the command line interface when you are adding new accounts or troubleshooting an issue. Most of the commands that you will send Frostybot would probably be via webhooks. That said, it is important to know that any command that can be sent over a webhook is also available in the CLI. You can manage your positions, see your balances, place orders and manage the Frostybot server on the CLI. To users who are not proficient with Linux, it can be a bit daunting at first, but once you learn the commands and syntax, you will come to find that the CLI can be an extremely powerful tool for trading. 
-> For example, using the Frostybot CLI, you can place 10 layered orders between two price levels, along with stop loss and take profit orders, in a few seconds using a single command. Doing the same directly on the exchange would take a lot longer. 
 
+#### Linking Frostybot to Your Exchange
+> **Exchange API keys**
+> 
+> Frostybot uses API keys to communicate with your exchange. Before configuring an API key in Frostybot, you need to first create it on the exchange. The procedure for doing this varies from exchange to exchange, but in general, the key would need permission to read your account balance and create orders (trade) for the relevant subaccount that you would like to link to Frostybot. **Never** allow the API key permission to perform withdrawals.
+>
+> Here is a screenshot of the New API Key window on FTX. You can create new API keys on the _Settings_ page on the exchange. You need to take note of the API key and secret, as this is what you will need to give to Frostybot.
+> 
+> ![](https://i.imgur.com/cmQMomW.png)
+> 
+> **Account Stubs**
+> 
+> Because Frostybot can be connected to multiple exchanges and subaccounts, it is important to differenciate these accounts in Frostybot. This is done by means of the _stub_. A stub is a short, lowercase name that you can give to each account that you configure in Frostybot. You will need to use this stub with all subsequent trading commands so make sure that it is easy to remember. A stub must be lowercase, and cannot contain spaces or special characters.
+> 
+> **Add Account in Frostybot**
+> 
+> To configure the API key on Frostybot, use this command syntax:
+>
+>     frostybot accounts:add stub=<stub> exchange=ftx apikey="<apikey>" secret="<secret>" subaccount="<FTX subaccount>"
+>
+> So, to use the API keys that we created earlier as an example, the command would be like this:
+>
+>     frostybot accounts:add stub=myftxalgosub exchange=ftx apikey="_deYv5EU9Q0KryQawU_H9-kaFDxmr31WgkNytWxt" secret="rgy_AZovEJRIuXH_6w2aKaR5YZvfvJgrfRfDYlIw" subaccount="Algo-Trading"
+>
+> * The _stub_ parameter must be **unique** for every account that you configure in Frostybot. Adding new API keys with the same stub as an existing account will overwrite the account in Frostybot with the new API keys.
+> * The _subaccount_ parameter is case-sensitive and must **exactly** match whatever the subaccount name is in FTX. If you want to link you main account to Frostybot, then leave out the subaccount parameter entirely.
+> * When adding a new account in Frostybot, the API key and secret will be automatically tested to ensure that they are able to access the exchange.
+>
+> Now that your account is created in Frostybot, you will be able to issue commands using that stub to get information about your account balance, current positions, orders, markets etc. Here are some examples using the _myftxalgosub_ stub that we just created:
+> 
+>     frostybot trade:myftxalgosub:balances                    (Will list the equity balances you have on the exchange)
+>     frostybot trade:myftxalgosub:markets                     (Will list info on all markets available on the exchange)
+>     frostybot trade:myftxalgosub:market symbol=BTC-PERP      (Will list info on the BTC-PERP market specifically)
+>     frostybot trade:myftxalgosub:positions                   (Will list info on all your current positions)
+>     frostybot trade:myftxalgosub:position symbol=XRP-PERP    (Will list info on XRP-PERP position specifically)
+>     frostybot trade:myftxalgosub:orders                      (Get list of orders from the exchange)
+>     frostybot trade:myftxalgosub:order status=open           (Get list of open orders)
+> 
+> **Remove Account in Frostybot**
+> 
+> If you would like to remove an account from Frostybot, use this command syntax:
+>
+>     frostybot accounts:delete stub=<stub>
+>
 #### Demonstration
-> Let us do a small demo to show you what we're talking about:
+> Now, let's do a small demo to show you the power of the Frostybot CLI:
 >
 > Firstly, we stop the Frostybot server and restart it in debug mode. This will allow us to see the live output of the log:
 > ![](https://i.imgur.com/98aOw6o.png)
 >
 > Then, using a separate connection to the console, we can run the following command:
 >
->     frostybot trade:myftxacc:long symbol=PRIV-PERP size=100 price=-1%,3%,10 stoptrigger=-5% profittrigger=+10% reduce=true
->
-> _Note: It is assumed for the purpose of this demonstration that the API keys have already been properly configured in Frostybot. We'll get to that a little later in this documentation._
+>     frostybot trade:myftxalgosub:long symbol=PRIV-PERP size=100 price=-1%,3%,10 stoptrigger=-5% profittrigger=+10% reduce=true
 >
 > **What this command is requesting Frostybot to do is this:**
 > * Use the account I have configured in Frostybot called _myftxacc_, in which I have configured the API keys for an FTX subaccount
