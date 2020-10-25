@@ -28,7 +28,7 @@ This page is a quick and dirty walkthrough to show you how to set up a Amazon Li
 
 > Give your new instance a name under the *Identify your Instance* section
 > 
-> ![](C:\Users\RAL105098\AppData\Roaming\marktext\images\2020-10-25-02-31-57-image.png)
+> ![](https://i.imgur.com/ibOTxQ3.png)
 
 
 
@@ -74,19 +74,19 @@ This page is a quick and dirty walkthrough to show you how to set up a Amazon Li
 
 **How to Connect to Your Lightsail Server**
 
-When installing Frostybot, and also when you want to use the Frostybot commandline, you will need to connect to your server's console. To do this, in Lightsail, click on *Home*, then click on the *Instances* tab, and then click on the console button as circled in the screenshot below
+> When installing Frostybot, and also when you want to use the Frostybot commandline, you will need to connect to your server's console. To do this, in Lightsail, click on *Home*, then click on the *Instances* tab, and then click on the console button as circled in the screenshot below
+> 
+> ![](https://i.imgur.com/9gqxpso.png)
+> 
+> The console window will open as displayed below. This is where you can enter commands to install and use Frostybot.
+> 
+> ![](https://i.imgur.com/Jfh1CJP.png)
 
-![](https://i.imgur.com/9gqxpso.png)
 
-The console window will open as displayed below. This is where you can enter commands to install and use Frostybot.
-
-![](https://i.imgur.com/Jfh1CJP.png)
-
-****
 
 **Your Lightsail Server is now Created**
 
-> Once you have opened the console, you can proceed to [install Frostybot]([Installing Frostybot · CryptoMF/frostybot-js Wiki · GitHub](https://github.com/CryptoMF/frostybot-js/wiki/Installing-Frostybot)). 
+> Once you have opened the console, you can proceed to [install Frostybot](https://github.com/CryptoMF/frostybot-js/wiki/Installing-Frostybot). 
 
 
 
