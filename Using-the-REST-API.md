@@ -11,7 +11,7 @@
 > 
 > * **POST**: Add a new account
 > * **PUT**: Update an existing account
-> * **GET**: Retirve account information
+> * **GET**: Retrieve account information
 > * **DELETE**: Delete an account
 >
 > It is worthwhile noting that Frostybot uses REST to communicate with your exchange. It provides you with a simple webhook interface for receiving TradingView alerts and translates those incoming webhook requests into REST requests which it sends to your exchange. In this way, Frostybot is basically just a proxy of sorts.
