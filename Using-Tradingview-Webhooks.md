@@ -9,7 +9,7 @@
 > * A target URL (which website must be notified about the event)
 > * A payload (What data must be sent along with the alert)
 > 
-> Frostybot listens on the URL http://\<your static ip\>/frostybot for incoming webhooks, and executes the commands it receives at this URL.
+> Frostybot listens on the URL http://\<your static ip\>/frostybot for incoming webhooks, and executes the commands it receives at this URL. Similarly, Frostybot uses webhooks to send notifications to Pushover, Telegram or Discord if you configure these notifications. Basically webhooks are a commonly used way that websites communicate with each other.
 
 #### TradingView Webhook Example
 > In TradingView you can specify a webhook URL on an alert. When the alert is triggered, Tradingview contacts the URL and sends it all the data in the alert's message box. Using these alert webhooks, Frostybot can receive commands from Tradingview to execute on the exchange when the alert is triggered in TradingView. Here is a screenshot of an example webhook configuration:
