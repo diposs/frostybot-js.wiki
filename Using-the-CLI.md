@@ -34,13 +34,13 @@
 >
 > Now that your account is created in Frostybot, you will be able to issue commands using that stub to get information about your account balance, current positions, orders, markets etc. Here are some examples using the _myftxalgosub_ stub that we just created:
 > 
->     frostybot trade:myftxalgosub:balances                    (Will list the equity balances you have on the exchange)
->     frostybot trade:myftxalgosub:markets                     (Will list info on all markets available on the exchange)
->     frostybot trade:myftxalgosub:market symbol=BTC-PERP      (Will list info on the BTC-PERP market specifically)
->     frostybot trade:myftxalgosub:positions                   (Will list info on all your current positions)
->     frostybot trade:myftxalgosub:position symbol=XRP-PERP    (Will list info on XRP-PERP position specifically)
->     frostybot trade:myftxalgosub:orders                      (Get list of orders from the exchange)
->     frostybot trade:myftxalgosub:order status=open           (Get list of open orders)
+>     frostybot trade:myftxalgosub:balances                  (Will list the equity balances you have on the exchange)
+>     frostybot trade:myftxalgosub:markets                   (Will list info on all markets available on the exchange)
+>     frostybot trade:myftxalgosub:market symbol=BTC-PERP    (Will list info on the BTC-PERP market specifically)
+>     frostybot trade:myftxalgosub:positions                 (Will list info on all your current positions)
+>     frostybot trade:myftxalgosub:position symbol=XRP-PERP  (Will list info on XRP-PERP position specifically)
+>     frostybot trade:myftxalgosub:orders                    (Get list of orders from the exchange)
+>     frostybot trade:myftxalgosub:order status=open         (Get list of open orders)
 > 
 > **Remove Account in Frostybot**
 > 
