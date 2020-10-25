@@ -223,6 +223,7 @@ These commands in the <i>trade</i> module are used for obtaining information fro
 These commands in the <i>trade</i> module are used for creating orders on the exchange, and includes commands such as long, short, buy, sell, close, takeprofit, stoploss, trailstop and cancel.
 
 ##### <a name="trade_longshort"></a>Long and Short Commands
+The parameters for Long and Short commands are identical. The only difference is that, if you would like your orders to be limited orders, the price needs to be below market price for long and above market price for short orders. This affects the relative price parameters. For long orders you want the relative prices to start with "-" (below market price) and for short orders you want the relative prices to start with "+" (abve market price).
 > <table>
 >   <tr>
 >     <th>Command</th>
@@ -232,35 +233,35 @@ These commands in the <i>trade</i> module are used for creating orders on the ex
 >     <th>Description</th>
 >   </tr>
 >   <tr>
->     <td rowspan=11 valign="top">trade:long</td>
->     <td rowspan=11 valign="top">Create a long order</td>
+>     <td rowspan=11 valign="top" align="center">trade:long <i>or</i> trade:short</td>
+>     <td rowspan=11 valign="top">Create a long <i>or</i> short order</td>
 >   </tr>
 >   <tr>
 >     <td><b>stub</b></td>
 >     <td>Yes</td>
->     <td>The account stub to use to connect to the exchange<br /><br /><b>Note:</b> If the stub is supplied in the command, such as <i>trade:&lt;stub&gt;:long</i>, then it is not required as a parameter</i></td>
+>     <td>The account stub to use to connect to the exchange<br /><br /><b>Note:</b> If the stub is supplied in the command, such as <i>trade:&lt;stub&gt;:long</i> or <i>trade:&lt;stub&gt;:short</i>, then it is not required as a parameter</i></td>
 >   </tr>
 >   <tr>
 >     <td><b>symbol</b></td>
 >     <td>Yes</td>
->     <td>The market symbol for which you would like to enter a long position</td>
+>     <td>The market symbol you want to trade</td>
 >   </tr>
 >   <tr>
 >     <td>base</td>
 >     <td rowspan=5>One of<br />these is<br />required</td>
->     <td>Order size provided in the markets <i>base</i> currency. For example, if the symbol is ETH/BTC then this parameter would be the amount of ETH you would like to buy</td>
+>     <td>Resultant position size provided in the market's <i>base</i> currency. For example, if the symbol is ETH/BTC then this parameter would be the total position size you would like to have, measured in ETH</td>
 >   </tr>
 >   <tr>
 >     <td>quote</td>
->     <td>Order size provided in the markets <i>quote</i> currency. For example, if the symbol is ETH/BTC then this parameter would be the amount of BTC worth of ETH that you would like to buy</td>
+>     <td>Resultant position size provided in the market's <i>quote</i> currency. For example, if the symbol is ETH/BTC then this parameter would be the total position size you would like to have, measured in BTC</td>
 >   </tr>
 >   <tr>
 >     <td>usd</td>
->     <td>Order size provided in USD. For example, if the symbol is ETH/BTC then this parameter would be the amount of USD worth of ETH that you would like to buy, using BTC. Frostybot will automatically use the BTC/USD market information to calculate this.</td>
+>     <td>Resultant position size provided in USD. For example, if the symbol is ETH/BTC then this parameter would be the total position size you would like to have, measured in USD. Frostybot will automatically use the BTC/USD or ETH/USD market information to calculate the order sizes.</td>
 >   </tr>
 >   <tr>
 >     <td>size</td>
->     <td>Order size calculated in USD.<br /><ul><li><b>Absolute Size:</b> If size=500, then the order size will be $500</li><li><b>Factored Sizing:</b> If size=2x, then the order size will be calculated at double the current account balance.</li><li><b>Percentage Sizing:</b> If size=150%, then the order size will be calculated at 1.5 times the current account balance.</li><li><b>Relative Sizing:</b> If size=+200 then the size will be calculated as the $position+$200. Conversely, if size=-200 then the size will be calculated as $position-$200.</li></ul></td>
+>     <td>Resultant position size calculated in USD.<br /><ul><li><b>Absolute Size:</b> If size=500, then the resultant position size will be $500</li><li><b>Factored Sizing:</b> If size=2x, then the resultant position size will be calculated at double the current account balance.</li><li><b>Percentage Sizing:</b> If size=150%, then the resultant position size will be calculated at 1.5 times the current account balance.</li><li><b>Relative Sizing:</b> If size=+200 then the current position size will be increased by $200. Conversely, if size=-200 then the current position size will be decreased by $200.</li></ul></td>
 >   </tr>
 >   <tr>
 >     <td>scale</td>
@@ -269,67 +270,17 @@ These commands in the <i>trade</i> module are used for creating orders on the ex
 >   <tr>
 >     <td>price</td>
 >     <td>No</td>
->     <td>The price at which you would like the order to execute. If not provided, a market order will be executed at the current market price.<br />Price can be provided in a number of forms:<br /><ul><li><b>Absolute Value:</b> If price=8000, and the symbol is BTC/USD, then the order will be a limit order with a price of $8000</li><li><b>Relative Value</b>: If price=-0.5 and symbol=BTC/ETH, then the price will be 0.5 ETH below the current market price.</li><li><b>Relative Percentage:</b> If price=-1%, then the price will be calculated at 1% below the current market price.</li><li><b>Layered Absolute:</b> If price=8000,8100,5 then 5 orders will be created, equally spaced between $8000 and $8100</li><li><b>Layered Relative:</b> If price=-10,80,6 then 6 orders will be created, equally spaced between $10 and $80 below market price.</li><li><b>Layered Relative Percentage:</b> If price=-1%,5%,10 then 10 orders will be created, equally spaced between 1% and 5% below current market price.</li></ul</td>
+>     <td>The price at which you would like the order to execute. If not provided, a market order will be executed at the current market price.<br />Price can be provided in a number of forms:<br /><ul><li><b>Absolute Value:</b> If price=8000, and the symbol is BTC/USD, then the order will be a limit order with a price of $8000</li><li><b>Relative Value</b>: If price=-0.5 and symbol=BTC/ETH, then the price will be 0.5 ETH <i>below</i> the current market price (for long orders). If the price=+0.5 then the price will be 0.5 ETH <i>above</i> the current market price (for short orders).</li><li><b>Relative Percentage:</b> If price=-1%, then the price will be calculated at 1% <i>below</i> the current market price (for long orders). If price=+1%, then the price will be calculated at 1% <i>above</i> the current market price (for short orders).</li><li><b>Layered Absolute:</b> If price=8000,8100,5 then 5 orders will be created, equally spaced between $8000 and $8100</li><li><b>Layered Relative:</b> If price=-10,80,6 then 6 orders will be created, equally spaced between $10 and $80 <i>below</i> market price (for long orders). If price=+10,80,6 then 6 orders will be created, equally spaced between $10 and $80 <i>above</i> market price (for short orders).</li><li><b>Layered Relative Percentage:</b> If price=-1%,5%,10 then 10 orders will be created, equally spaced between 1% and 5% <i>below</i> current market price (for long orders). If price=+1%,5%,10 then 10 orders will be created, equally spaced between 1% and 5% <i>above</i> current market price (for short orders).</li></ul</td>
 >    </tr>
 >   <tr>
 >     <td>post</td>
 >     <td>No</td>
->     <td>If post=true, the order(s) will be submitted as "Post Only"</td>
+>     <td>If post=true, the order(s) will be submitted to the exchange as "Post Only" orders</td>
 >   </tr>
 >   <tr>
 >     <td>ioc</td>
 >     <td>No</td>
->     <td>If ioc=true, the order(s) will be submitted as "Immediate or Cancel", also known as "Fill or Kill"</td>
->   </tr>
->   <tr>
->     <td rowspan=11 valign="top">trade:short</td>
->     <td rowspan=11 valign="top">Create a short order</td>
->   </tr>
->   <tr>
->     <td><b>stub</b></td>
->     <td>Yes</td>
->     <td>The account stub to use to connect to the exchange<br /><br /><b>Note:</b> If the stub is supplied in the command, such as <i>trade:&lt;stub&gt;:short</i>, then it is not required as a parameter</i></td>
->   </tr>
->   <tr>
->     <td><b>symbol</b></td>
->     <td>Yes</td>
->     <td>The market symbol for which you would like to enter a short position</td>
->   </tr>
->   <tr>
->     <td>base</td>
->     <td rowspan=5>One of<br />these is<br />required</td>
->     <td>Order size provided in the markets <i>base</i> currency. For example, if the symbol is ETH/BTC then this parameter would be the amount of ETH you would like to sell</td>
->   </tr>
->   <tr>
->     <td>quote</td>
->     <td>Order size provided in the markets <i>quote</i> currency. For example, if the symbol is ETH/BTC then this parameter would be the amount of BTC worth of ETH that you would like to sell</td>
->   </tr>
->   <tr>
->     <td>usd</td>
->     <td>Order size provided in USD. For example, if the symbol is ETH/BTC then this parameter would be the amount of USD worth of ETH that you would like to sell, using BTC. Frostybot will automatically use the BTC/USD market information to calculate this.</td>
->   </tr>
->   <tr>
->     <td>size</td>
->     <td>Order size calculated in USD.<br /><ul><li><b>Absolute Size:</b> If size=500, then the order size will be $500</li><li><b>Factored Sizing:</b> If size=2x, then the order size will be calculated at double the current account balance.</li><li><b>Percentage Sizing:</b> If size=150%, then the order size will be calculated at 1.5 times the current account balance.</li><li><b>Relative Sizing:</b> If size=+200 then the size will be calculated as the $position+$200. Conversely, if size=-200 then the size will be calculated as $position-$200.</li></ul></td>
->   </tr>
->   <tr>
->     <td>scale</td>
->     <td>When provided, the current position size will be scaled by this value. For example, if scale=1.1, then the current position will be increased by 10%. If scale=0.9 then the current position size will be decreased by 10%.</td>
->   </tr>
->   <tr>
->     <td>price</td>
->     <td>No</td>
->     <td>The price at which you would like the order to execute. If not provided, a market order will be executed at the current market price.<br />Price can be provided in a number of forms:<br /><ul><li><b>Absolute Value:</b> If price=8000, and the symbol is BTC/USD, then the order will be a limit order with a price of $8000</li><li><b>Relative Value</b>: If price=+0.5 and symbol=BTC/ETH, then the price will be 0.5 ETH above the current market price.</li><li><b>Relative Percentage:</b> If price=+1%, then the price will be calculated at 1% above the current market price.</li><li><b>Layered Absolute:</b> If price=8000,8100,5 then 5 orders will be created, equally spaced between $8000 and $8100</li><li><b>Layered Relative:</b> If price=+10,80,6 then 6 orders will be created, equally spaced between $10 and $80 above market price.</li><li><b>Layered Relative Percentage:</b> If price=+1%,5%,10 then 10 orders will be created, equally spaced between 1% and 5% above current market price.</li></ul</td>
->    </tr>
->   <tr>
->     <td>post</td>
->     <td>No</td>
->     <td>If post=true, the order(s) will be submitted as "Post Only"</td>
->   </tr>
->   <tr>
->     <td>ioc</td>
->     <td>No</td>
->     <td>If ioc=true, the order(s) will be submitted as "Immediate or Cancel", also known as "Fill or Kill"</td>
+>     <td>If ioc=true, the order(s) will be submitted to the exchange as "Immediate or Cancel", also known as "Fill or Kill"</td>
 >   </tr>
 > </table>
 
