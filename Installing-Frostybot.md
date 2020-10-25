@@ -9,7 +9,7 @@ In order to assist you with installing NodeJS and Frostybot, we have created an 
 > sudo /tmp/install.sh
 
 *NOTE: For more advanced users, you can follow the install progress by opening another tty to the server and tailing /tmp/install.log*
-
+> sudo tail -f /tmp/install.log
 
 
 #### Installing Frostybot Manually
