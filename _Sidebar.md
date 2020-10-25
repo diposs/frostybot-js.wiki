@@ -18,7 +18,7 @@
 > 
 > [Tradingview Webhooks](https://github.com/CryptoMF/frostybot-js/wiki/Using-Tradingview-Webhooks)
 > 
-> [REST API](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot's-REST-API)
+> [REST API](https://github.com/CryptoMF/frostybot-js/wiki/REST-API)
 
 **Frostybot Command Reference**
 
