@@ -4,12 +4,12 @@
 
 In order to assist you with installing NodeJS and Frostybot, we have created an install script to automate the process. To use this script, connect to your server's console and run the following commands (Note: You can copy/paste the commands below directly into the console):
 
-> curl -sk https://frostybot.s3.eu-west-3.amazonaws.com/install -o /tmp/install.sh  
-> sudo chmod +x /tmp/install.sh  
-> sudo /tmp/install.sh
+    curl -sk https://frostybot.s3.eu-west-3.amazonaws.com/install -o /tmp/install.sh  
+    sudo chmod +x /tmp/install.sh  
+    sudo /tmp/install.sh
 
 For more advanced users, you can follow the install progress by opening a separate console to the server and following the install log:
-> sudo tail -f /tmp/install.log
+    sudo tail -f /tmp/install.log
 
 
 #### Installing Frostybot Manually
@@ -30,11 +30,11 @@ If you would prefer to not use the install script, you can use the following com
 If you would prefer not to install Frostybot at all, simply use our docker image which is built from the latest frostybot-js code. 
 *Note: this option is not supported on AWS LightSail. It is intended for more advanced users who already have a Docker server set up.*
 
-> docker run -p 80:80 --detach --name frostybot frostyio/frostybot-js:latest
+    docker run -p 80:80 --detach --name frostybot frostyio/frostybot-js:latest
 
 To connect to your Frostybot container, use docker exec like this:
 
-> docker exec -it frostybot "/bin/bash"
+    docker exec -it frostybot "/bin/bash"
 
 
 ***
