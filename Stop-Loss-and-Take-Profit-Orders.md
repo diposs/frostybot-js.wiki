@@ -1,1 +1,0 @@
-Stop Loss and Take Profit Orders
