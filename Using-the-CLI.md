@@ -1,7 +1,7 @@
 
 ***
 
-#### Using the Command Line Interface (CLI)
+#### Introduction to the Command Line Interface (CLI)
 
 > You'll most like only use the command line interface when you are adding new accounts or troubleshooting an issue. Most of the commands that you will send Frostybot would probably be via webhooks. That said, it is important to know that any command that can be sent over a webhook is also available in the CLI. You can manage your positions, see your balances, place orders and manage the Frostybot server on the CLI. To users who are not proficient with Linux, it can be a bit daunting at first, but once you learn the commands and syntax, you will come to find that the CLI can be an extremely powerful tool for trading. 
 
