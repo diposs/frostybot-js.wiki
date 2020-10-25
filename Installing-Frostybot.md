@@ -30,8 +30,11 @@ If you would prefer to not use the install script, you can use the following com
 
 If you would prefer not to install Frostybot at all, simply use our docker image which is built from the latest frostybot-js code. 
 *Note: this option is not supported on AWS LightSail. It is intended for more advanced users who already have a Docker server set up.*
+
 > docker run -p 80:80 --detach --name frostybot frostyio/frostybot-js:latest
+
 To connect to your Frostybot container, use docker exec like this:
+
 > docker exec -it frostybot "/bin/bash"
 
 
