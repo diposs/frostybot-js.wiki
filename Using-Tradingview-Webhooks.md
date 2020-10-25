@@ -50,5 +50,5 @@
 #### Important Note Regarding the _syminfo.ticker_ variable in PineScript
 > There is a caveat to this approach that you may have not considered. In Pinescript we are using the _syminfo.ticker_ variable to get the chart's ticker and use it for the _symbol_ parameter in the Frostybot commands. The problem with this is that the TradingView ticker is LINKPERP and the FTX exchange symbol is actually LINK-PERP (with a hyphen). Therefore, without any intervention, Frostybot will not be able to execute these orders as the FTX exchange will not know about the LINKPERP market (without the hyphen). To get around this sillyness, Frostybot has a symbol mapping feature. To map the LINKPERP from TradingView to the LINK-PERP from FTX, enter the following command on the CLI:
 > 
->     frostybot symbolmap:add symbol=LINKPERP mapping=LINK-PERP
+>     frostybot symbolmap:add exchange=ftx symbol=LINKPERP mapping=LINK-PERP
 > 
