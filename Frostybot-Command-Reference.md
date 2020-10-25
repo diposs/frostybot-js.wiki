@@ -289,7 +289,7 @@ The parameters for Long and Short commands are identical. The only difference is
 >   </tr>
 > </table>
 
-**Important Notes and Long and Short Orders**
+**Important Notes Regarding Long and Short Orders**
 * The sizing that you provide to the command is the total size that you would like to be long or short, once the orders have all executed. For example, if you are already long $2000, and you enter a long command with a size or $5000, then the command will issue a buy order for $3000, so that you will be long the $5000 you requested.
 * If you are already long or short more than than the requested size, no orders will be executed.
 * When using relative negative sizing (beginning with a -) do decrease your position size, if the resulting target size is less than zero, your position will be closed. The position will not flip between long and short in this scenario.
