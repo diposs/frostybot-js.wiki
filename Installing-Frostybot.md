@@ -8,6 +8,10 @@
 >     sudo chmod +x /tmp/install.sh  
 >     sudo /tmp/install.sh
 > 
+> The output of the above commands should be similar to this:
+> 
+> ![](https://i.imgur.com/V7UALmg.png)
+> 
 > For more advanced users, you can follow the install progress by opening a separate console to the server and following the install log:
 > 
 >     sudo tail -f /tmp/install.log
