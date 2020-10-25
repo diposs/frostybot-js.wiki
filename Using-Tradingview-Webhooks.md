@@ -54,4 +54,4 @@
 > 
 
 ***
-Continue to [REST API](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot's-REST-API)
+Continue to [REST API](https://github.com/CryptoMF/frostybot-js/wiki/REST-API)
