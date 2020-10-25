@@ -41,3 +41,4 @@
 > ```
 
 ---
+Continue to [Using the Command Line Interface (CLI)](https://github.com/CryptoMF/frostybot-js/wiki/Using-the-CLI)
