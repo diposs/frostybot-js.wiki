@@ -6,7 +6,9 @@ This page is a quick and dirty walkthrough to show you how to set up a Amazon Li
 
 
 
-**Create and Amazon Lightsail Account**
+
+
+#### **Create and Amazon Lightsail Account**
 
 > You will need to signup at [Amazon Lightsail](https://lightsail.aws.amazon.com) (it's only about $3.50 per month).  
 > 
@@ -16,7 +18,9 @@ This page is a quick and dirty walkthrough to show you how to set up a Amazon Li
 
 
 
-**Create an Ubuntu Instance**
+
+
+#### **Create an Ubuntu Instance**
 
 > Click on the Create Instance button to create a new instance. Under the *Pick Your Image Instance* section, select *Linux/Unix*, then select *OS Only*, and then select Ubuntu 20.04LTS, in the order as indicated on this screenshot:
 > 
@@ -24,7 +28,9 @@ This page is a quick and dirty walkthrough to show you how to set up a Amazon Li
 
 
 
-**Give the Server a Name**
+
+
+#### **Give the Server a Name**
 
 > Give your new instance a name under the *Identify your Instance* section
 > 
@@ -32,7 +38,9 @@ This page is a quick and dirty walkthrough to show you how to set up a Amazon Li
 
 
 
-**Create the Server**
+
+
+#### **Create the Server**
 
 > Then click the Create Instance button at the bottom to create the instance. It should take about 2 or 3 minutes to complete. While the instance is being created, its status will be Pending like in the screenshot below:
 > 
@@ -40,7 +48,9 @@ This page is a quick and dirty walkthrough to show you how to set up a Amazon Li
 
 
 
-**Wait for Server to be Created**
+
+
+#### Wait for Server to Start Up
 
 > Once the instance has been created, its status will change to *Running*. You can also see the IP address assigned to the instance. In this case its 65.0.102.24. However, this IP address is *dynamic*, which means that it will change each time the server is rebooted. Dynamic addresses are not well suited for use with webhooks, so we will need to create a *static* address and link it to the server. This will ensure that the IP address will not change when the server is rebooted..
 > 
@@ -48,7 +58,9 @@ This page is a quick and dirty walkthrough to show you how to set up a Amazon Li
 
 
 
-**Create a Static IP Address**
+
+
+#### **Create a Static IP Address**
 
 > Select the *Networking* tab in your Lightsail Dashboard, and then click on the *Create Static IP* button.
 > 
@@ -56,7 +68,9 @@ This page is a quick and dirty walkthrough to show you how to set up a Amazon Li
 
 
 
-**Attach the Static IP to your Server**
+
+
+#### **Attach the Static IP to your Server**
 
 > Attach the new static IP to your server by selecting the server from the dropdown box. Also give the static IP address a name. Then click the *Create *button to create the static IP address.
 > 
@@ -64,7 +78,9 @@ This page is a quick and dirty walkthrough to show you how to set up a Amazon Li
 
 
 
-**Keep Note of Your Static IP**
+
+
+#### **Keep Note of Your Static IP**
 
 > You will then be presented with your new static IP address. This IP address will not change, even if you reboot the server. You can also point a domain name such as frostybot.mydomain.com to this IP address, but that is not in the scope of this document. You will use this IP address when configuring your webhooks, so make a note of it.
 > 
@@ -72,7 +88,9 @@ This page is a quick and dirty walkthrough to show you how to set up a Amazon Li
 
 
 
-**How to Connect to Your Lightsail Server**
+
+
+#### **How to Connect to Your Lightsail Server**
 
 > When installing Frostybot, and also when you want to use the Frostybot commandline, you will need to connect to your server's console. To do this, in Lightsail, click on *Home*, then click on the *Instances* tab, and then click on the console button as circled in the screenshot below
 > 
@@ -84,13 +102,15 @@ This page is a quick and dirty walkthrough to show you how to set up a Amazon Li
 
 
 
-**Your Lightsail Server is now Created**
+#### **Your Lightsail Server is now Created**
 
 > Once you have opened the console, you can proceed to [install Frostybot](https://github.com/CryptoMF/frostybot-js/wiki/Installing-Frostybot). 
 
 
 
-**Lightsail Console Tips**
+
+
+#### **Lightsail Console Tips**
 
 > - You can copy/paste commands from this documentation directly into the console, which is quite handy when having to enter particularly long commands.
 > 
