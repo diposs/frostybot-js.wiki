@@ -27,7 +27,6 @@
 * [Trading](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#trade)
   * [Long and Short Orders](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#trade_longshort)
   * [Buy and Sell Orders](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#trade_buysell)
-  * [Layered Orders](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#trade_layered)
   * [Close Orders](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#trade_close)
   * [Stop Loss & Take Profit](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#trade_sltp)
   * [Trailing Stop Orders](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#trade_ts)
