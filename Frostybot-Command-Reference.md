@@ -103,7 +103,7 @@ These commands in the <i>accounts</i> module are used for managing the exchange 
 
 These commands in the <i>trade</i> module are used for obtaining information from the exchange about your current balances, positions, orders and markets.
 
-##### <a name="info_balancess"></a>Account Balances
+##### <a name="info_balances"></a>Account Balances
 > 
 > <table>
 >   <tr>
