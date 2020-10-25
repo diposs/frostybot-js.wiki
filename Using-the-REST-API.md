@@ -21,4 +21,4 @@
 #### REST Documentation
 > Since the REST API is for specific niche cases, we have not yet fully documented it, and have chosen to instead focus on the documentation of the more commonly used parts of Frostybot. 
 > 
-> We will get around to fully documenting the REST API, but for the moment we have some auto-generated documentation from Postman available [here](https://documenter.getpostman.com/view/6308544/TVYF7dc3). If you need more information about the REST API, please feel free to ask us on our [Discord channels](https://discord.gg/yK4U93s).
+> We will get around to fully documenting the REST API on Swagger, but for the moment we have some auto-generated documentation from Postman available [here](https://documenter.getpostman.com/view/6308544/TVYF7dc3). If you need more information about the REST API, please feel free to ask us on our [Discord channels](https://discord.gg/yK4U93s).
