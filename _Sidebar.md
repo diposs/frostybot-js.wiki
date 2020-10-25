@@ -34,6 +34,7 @@
 > *   [Stop Loss & Take Profit](https://github.com/CryptoMF/frostybot-js/wiki/Stop-Loss-and-Take-Profit-Orders)
 > *   [Trailing Stop Orders](https://github.com/CryptoMF/frostybot-js/wiki/Trailing-Stop-Orders)
 > *   [Cancelling Orders](https://github.com/CryptoMF/frostybot-js/wiki/Cancelling-Orders)
+> 
 > [Cache Management](https://github.com/CryptoMF/frostybot-js/wiki/Cache-Management)
 > 
 > [Whitelist](https://github.com/CryptoMF/frostybot-js/wiki/Whitelist-Management)
