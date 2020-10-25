@@ -101,8 +101,62 @@
 > </table>
 
 #### <a name="trade"></a>Trading and Exchange Information
+>
+> These commands in the trade module are used for obtaining information from the exchange about your current balances, positions, orders and markets. This module is also resposible for all the the trading commands, such as long, short, buy, sell, close, takeprofit, stoploss, trailstop and cancel.
+>
 
 ##### <a name="trade_info"></a>Exchange Information 
+> <table>
+>   <tr>
+>     <th>Command</th>
+>     <th>Description</th>
+>     <th>Parameter</th>
+>     <th>Required</th>
+>     <th>Description</th>
+>   </tr>
+>   <tr>
+>     <td>trade:markets</td>
+>     <td>Get a list of markets supported by this exchange</td>
+>     <td><b>stub</b></td>
+>     <td>Yes</td>
+>     <td>The account stub to use to connect to the exchange.<br /><i>Note: If the stub is supplied in the command, it is not required as a parameter</i></td>
+>    </tr>
+>   <tr>
+>     <td rowspan=3>trade:market</td>
+>     <td rowspan=3>Get information for a specific market symbol</td>
+>    </tr>
+>    <tr>
+>     <td><b>stub</b></td>
+>     <td>Yes</td>
+>     <td>The account stub to use to connect to the exchange</td>
+>    </tr>
+>    <tr>
+>     <td><b>symbol</b></td>
+>     <td>Yes</td>
+>     <td>The market symbol you would like to retrieve information for</td>
+>    </tr>
+>   <tr>
+>     <td>trade:positions</td>
+>     <td>Get a list of current open positions from the exchange</td>
+>     <td><b>stub</b></td>
+>     <td>Yes</td>
+>     <td>The account stub to use to connect to the exchange</td>
+>    </tr>
+>   <tr>
+>     <td rowspan=3>trade:position</td>
+>     <td rowspan=3>Get position information for a specific market symbol</td>
+>    </tr>
+>    <tr>
+>     <td><b>stub</b></td>
+>     <td>Yes</td>
+>     <td>The account stub to use to connect to the exchange</i></td>
+>    </tr>
+>    <tr>
+>     <td><b>symbol</b></td>
+>     <td>Yes</td>
+>     <td>The market symbol you would like to get your position information for</td>
+>    </tr>
+> </table>
 
 ##### <a name="trade_longshort"></a>Long and Short Commands
 
