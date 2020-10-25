@@ -72,6 +72,7 @@
 >
 > Here is the output from the debug log. As you can see, Frostybot is doing a lot of work in the background:
 > ![](https://i.imgur.com/qKWfluO.png)
+> _(Tip: Right-click on the image and open it in a new tab to make it easier to read)_
 >
 > And here are the orders on the Exchange chart:
 > ![](https://i.imgur.com/QyCCo7k.png)
