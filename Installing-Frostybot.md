@@ -20,6 +20,7 @@ If you would prefer to not use the install script, you can use the following com
 > sudo apt install nodejs npm jq wget git sqlite3
 > sudo mkdir -p /usr/local && cd /usr/local/
 > sudo git clone https://github.com/CryptoMF/frostybot-js.git frostybot-js
+
 > cd /usr/local/frostybot-js
 > sudo chgrp $USER -R /usr/local/frostybot-js
 > sudo npm install --unsafe-perm
