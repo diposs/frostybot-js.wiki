@@ -31,10 +31,12 @@
 > And here are the orders on the Exchange chart:
 > ![](https://i.imgur.com/QyCCo7k.png)
 >
-> As you can see from this demonstration, Frostybot can be extremely powerful when used on the commandline. It is worthwhile to study the command syntax in the _Command Reference_ section of this manual to fully understand what Frostybot is capable of. 
+> The 12 orders we just placed can all be cancelled using a single command too:
 >
-> The 12 orders I just placed can all be cancelled using a single command too:
 >    frostybot trade:myftxacc:cancelall symbol=PRIV-PERP
+>
+> As you can see from this demonstration, Frostybot can be extremely powerful when used on the commandline. It is worthwhile to study the command syntax in the _Command Reference_ section of this manual to fully understand what Frostybot is capable of. 
+
 
 #### Further Reading
 
