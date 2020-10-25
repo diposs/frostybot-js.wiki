@@ -19,4 +19,6 @@
 > If you don't fully understand this concept, don't worry. Typically REST APIs are used by developers who understand how they work. If you are not planning on integrating with anything other than TradingView, then there is no need to understand the REST API. You can safely skip this page in the documentation. The Frostybot REST API is for developers that want different integration capabilities than what webhooks provide.
 
 #### REST Documentation
-> Since the REST API is for specific niche cases, we have not yet fully documented it and have chosen to instead focus on the documentation of the more commonly used parts of Frostybot. We will get around to fully documenting the REST API, but for the moment we have some auto-generated documentation from Postman available [here](https://documenter.getpostman.com/view/6308544/TVYF7dc3). If you need more information about the REST API, please feel free to ask us on our [Discord channels](https://discord.gg/yK4U93s).
+> Since the REST API is for specific niche cases, we have not yet fully documented it, and have chosen to instead focus on the documentation of the more commonly used parts of Frostybot. 
+> 
+> We will get around to fully documenting the REST API, but for the moment we have some auto-generated documentation from Postman available [here](https://documenter.getpostman.com/view/6308544/TVYF7dc3). If you need more information about the REST API, please feel free to ask us on our [Discord channels](https://discord.gg/yK4U93s).
