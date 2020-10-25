@@ -32,6 +32,11 @@
 > * The _subaccount_ parameter is case-sensitive and must **exactly** match whatever the subaccount name is in FTX. If you want to link you main account to Frostybot, then leave out the subaccount parameter entirely.
 > * When adding a new account in Frostybot, the API key and secret will be automatically tested to ensure that they are able to access the exchange.
 >
+> The output of the accounts:add command should look similar to this screenshot:
+> 
+> ![](https://i.imgur.com/3GHnmYc.png)
+> _Note: This output format is called JSON, and is commonly used in API systems. More information about JSON can be found [here](https://www.json.org/json-en.html)_
+>
 > Now that your account is created in Frostybot, you will be able to issue commands using that stub to get information about your account balance, current positions, orders, markets etc. Here are some examples using the _myftxalgosub_ stub that we just created:
 > 
 >     frostybot trade:myftxalgosub:balances                  (Will list the equity balances you have on the exchange)
