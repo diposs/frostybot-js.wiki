@@ -33,7 +33,7 @@
 #### <a name="accounts"></a>Account Management
 
 >
-> These commands are used for managing the exchange accounts configured in Frostybot
+> These commands in the accounts module are used for managing the exchange accounts configured in Frostybot
 >
 > <table>
 >   <tr>
