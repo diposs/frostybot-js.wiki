@@ -11,3 +11,7 @@
 
 
 If you would prefer to use Docker, the latest Frostybot-JS can be found at frostyio/frostybot-js:latest
+
+
+***
+Continue to [Installing Frostybot](https://github.com/CryptoMF/frostybot-js/wiki/Installing-Frostybot)
