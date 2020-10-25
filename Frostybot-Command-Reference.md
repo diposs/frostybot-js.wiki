@@ -234,7 +234,7 @@ The parameters for Long and Short commands are identical. The only difference is
 >   </tr>
 >   <tr>
 >     <td rowspan=12 valign="top" align="center">trade:long <i>or</i> trade:short</td>
->     <td rowspan=12 valign="top">Execute the required buy or sell orders so that your position size equals the provided sizing parameter.</td>
+>     <td rowspan=12 valign="top">Execute the required buy or sell orders so that your position size equals the size requested.</td>
 >   </tr>
 >   <tr>
 >     <td><b>stub</b></td>
@@ -288,6 +288,13 @@ The parameters for Long and Short commands are identical. The only difference is
 >     <td>If ioc=true, the order(s) will be submitted to the exchange as "Immediate or Cancel", also known as "Fill or Kill"</td>
 >   </tr>
 > </table>
+
+**Important Nodes and Long and Short Orders**
+* The sizing that you provide to the command is the total size that you would like to be long or short, once the orders have all executed. For example, if you are already long $2000, and you enter a long command with a size or $5000, then the command will issue a buy order for $3000, so that you will be long the $5000 you requested.
+* If you are already long or short more than than the requested size, no orders will be executed.
+* When using relative negative sizing (beginning with a -) do decrease your position size, if the resulting target size is less than zero, your position will be closed. The position will not flip between long and short in this scenario.
+* If you are long and you execute a short command, only then will your position will be flipped so that you are short the requested size, and vice versa for flips from short to long. For example, if you are long $2000, and you enter a short command with a size of $5000, then a sell order of $7000 will be executed so that you are flipped short and the resulting position size equals the requested size of $5000. 
+
 
 ##### <a name="trade_buysell"></a>Buy and Sell Commands
 
