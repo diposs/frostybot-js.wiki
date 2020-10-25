@@ -43,8 +43,8 @@ These commands in the <i>accounts</i> module are used for managing the exchange 
 >     <th>Description</th>
 >   </tr>
 >   <tr>
->     <td rowspan=7>accounts:add</td>
->     <td rowspan=7>Add a new account stub to Frostybot</td>
+>     <td rowspan=7 valign=top>accounts:add</td>
+>     <td rowspan=7 valign=top>Add a new account stub to Frostybot</td>
 >    </tr>
 >    <tr>
 >     <td><b>stub<b/></td>
@@ -367,9 +367,6 @@ The parameters for Buy and Sell commands are identical. The only difference is t
 * The sizing that you provide to the command is the size of the order, and not the size of the resulting position (as with Long and Short orders). For example, if you are already long $2000, and you enter a buy command with a size or $5000, then the command will issue a buy order for $5000, so that you will end up being long $7000.
 * If you are long $5000 and you enter a sell command for $2000, you will end up being long $3000.
 * Unlike long and short orders, if the position size decreases below zero, the position will be flipped between long and short. For example, if you are long $2000 and you enter a sell order for $5000, then the position will flip short and you will end up being short $3000.
-
-
-#### <a name="trade_layered"></a>Layered Orders
 
 #### <a name="trade_close"></a>Close Orders
 
