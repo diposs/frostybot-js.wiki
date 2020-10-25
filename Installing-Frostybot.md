@@ -28,8 +28,8 @@
 >     sudo chgrp $USER -R /usr/local/frostybot-js
 >     sudo npm install --unsafe-perm
 >     sudo ln -s /usr/local/frostybot-js/frostybot /usr/bin/frostybot
-
-
+>     frostybot start
+>     frostybot autostart
 
 #### Using Our Docker Image
 
