@@ -4,74 +4,102 @@
 
 This page is a quick and dirty walkthrough to show you how to set up a Amazon Lightsail Ubuntu VPS for use with Frostybot.  
 
+
+
 **Create and Amazon Lightsail Account**
 
-> You will need to signup at \[Amazon Lightsail\](https://lightsail.aws.amazon.com/) (it's only about $3.50 per month).  
+> You will need to signup at [Amazon Lightsail](https://lightsail.aws.amazon.com) (it's only about $3.50 per month).  
 > 
 > Once you have signed up and logged in, you will see your Lightsail dashboard.
 > 
->  !\[Lightsail1\](https://i.imgur.com/JsTXxQ0.png)
+> ![](https://i.imgur.com/JsTXxQ0.png)
+
+
 
 **Create an Ubuntu Instance**
 
-\* Click on the Create Instance button to create a new instance. Under the Pick Your Image Instance section, select Linux/Unix, then select OS Only, and then select Ubuntu 18.04, in the order as indicated on this screenshot:
+> Click on the Create Instance button to create a new instance. Under the *Pick Your Image Instance* section, select *Linux/Unix*, then select *OS Only*, and then select Ubuntu 20.04LTS, in the order as indicated on this screenshot:
+> 
+> ![](https://i.imgur.com/5EHSn68.png)
 
- !\[Lightsail2\](https://i.imgur.com/e65cVF6.png)
 
-\* Under the Choose your Instance Plan section, select the cheapest option ($3.50 a month). This is more than sufficient to run Frostybot.
 
- !\[Lightsail3\](https://i.imgur.com/eIv78wn.png)
+**Give the Server a Name**
 
-\* Lastly, give your new instance a name under the "Identify your Instance" section
+> Give your new instance a name under the *Identify your Instance* section
+> 
+> ![](C:\Users\RAL105098\AppData\Roaming\marktext\images\2020-10-25-02-31-57-image.png)
 
- !\[Lightsail4\](https://i.imgur.com/MuS401l.png)
 
-\* Then click the Create Instance button at the bottom to create the instance. It should take about 2 or 3 minutes to complete. While the instance is being created, its status will be "Pending" like in the screenshot below:
 
- !\[Lightsail5\](https://i.imgur.com/V5AFi1G.png)
+**Create the Server**
 
-\* Once the instance has been created, its status will change to "Running". You can also see the IP address assigned to the instance. In this case its 52.28.96.113. This IP address is dynamic and will change every time your reboot the instance. For this reason we cannot use it for Frostybot, as Tradingview will not know which IP address to send the commands to.
+> Then click the Create Instance button at the bottom to create the instance. It should take about 2 or 3 minutes to complete. While the instance is being created, its status will be Pending like in the screenshot below:
+> 
+> ![](https://i.imgur.com/gsl61av.png)
 
- !\[Lightsail6\](https://i.imgur.com/5UT7vP2.png)
 
-\### Create a Static IP Address
 
-\* What we need to do now is create a static IP address that does not change when you reboot the instance. To do this, select the Networking tab in your Lightsail dashboard, and then click on the Create Static IP button.
+**Wait for Server to be Created**
 
- !\[Lightsail7\](https://i.imgur.com/sKBdIPt.png)
+> Once the instance has been created, its status will change to *Running*. You can also see the IP address assigned to the instance. In this case its 65.0.102.24. However, this IP address is *dynamic*, which means that it will change each time the server is rebooted. Dynamic addresses are not well suited for use with webhooks, so we will need to create a *static* address and link it to the server. This will ensure that the IP address will not change when the server is rebooted..
+> 
+> ![](https://i.imgur.com/zdt95xz.png)
 
-\* Attach the static IP to your newly created instance and give the static IP a name. Then click the Create button to create the static IP address.
 
- !\[Lightsail8\](https://i.imgur.com/3QOt3xZ.png)
 
-\* You will then be presented with your new static IP adddress. This IP address will not change, even if you reboot the instance. You can also point a domain name such as frostybot.mydomain.com to this IP address if you want (the procedure to do this is not provided in this document, but it's easy enough to find tutorials on how to do this).
+**Create a Static IP Address**
 
- !\[Lightsail9\](https://i.imgur.com/JSuQXAz.png)
+> Select the *Networking* tab in your Lightsail Dashboard, and then click on the *Create Static IP* button.
+> 
+> ![](https://i.imgur.com/0RAzofy.png)
 
-\### Install Web Server, PHP and Frostybot
 
-\* Click the Home button at the top of the page to be taken back to the dashboard. You can now see that the instance has been given the static IP address. Click on the Console button (circled in the screenshot below) to open the console of your instance.
 
- !\[Lightsail10\](https://i.imgur.com/jGsqePL.png)
+**Attach the Static IP to your Server**
 
-\* Once you have opened the console, you can proceed to install Frostybot using the install script. All you need to type in the console is the following 3 commands (you can also copy/paste them into the console):
+> Attach the new static IP to your server by selecting the server from the dropdown box. Also give the static IP address a name. Then click the *Create *button to create the static IP address.
+> 
+> ![](https://i.imgur.com/ULfaEGB.png)
 
-     wget -4 https://tinyurl.com/frostybot-installer -O /tmp/install.sh
 
-     chmod 700 /tmp/install.sh
 
-     /tmp/install.sh
+**Keep Note of Your Static IP**
 
- The output should look similar to the following screenshot:
+> You will then be presented with your new static IP address. This IP address will not change, even if you reboot the server. You can also point a domain name such as frostybot.mydomain.com to this IP address, but that is not in the scope of this document. You will use this IP address when configuring your webhooks, so make a note of it.
+> 
+> ![](https://i.imgur.com/bObydjj.png)
 
- !\[Lightsail11\](https://i.imgur.com/yAL5Rkj.png)      
 
-\* Frostybot is now installed and accessible via http://\\\<yourstaticip\\>/frostybot (replace \\\<yourstaticip\\> with the static IP address that you created earlier. In this example's case the URL is http://18.185.145.110/frostybot/. If you try to browse to the address, you should see output similar to the following:
 
- !\[Lightsail12\](https://i.imgur.com/yplGT2H.png)        
+**How to Connect to Your Lightsail Server**
 
- This error is expected, as Frostybot will only accept commands coming from Tradingview for security reasons, but the fact that you can see the error means that Frostybot is working correctly.  
+When installing Frostybot, and also when you want to use the Frostybot commandline, you will need to connect to your server's console. To do this, in Lightsail, click on *Home*, then click on the *Instances* tab, and then click on the console button as circled in the screenshot below
 
-\### Configure Frostybot
+![](https://i.imgur.com/9gqxpso.png)
 
-\* The URL that you used now will be the same URL you enter in the Webhook URL section of your Tradingview alerts. You can now proceed to configure your preferred exchange API keys - Please continue \[here\](https://github.com/CryptoMF/frostybot/blob/master/INSTALLATION.md#post-installation-configuration) for more information on configuring your bot and setting up Tradingview webhooks.
+The console window will open as displayed below. This is where you can enter commands to install and use Frostybot.
+
+![](https://i.imgur.com/Jfh1CJP.png)
+
+****
+
+**Your Lightsail Server is now Created**
+
+> Once you have opened the console, you can proceed to [install Frostybot]([Installing Frostybot · CryptoMF/frostybot-js Wiki · GitHub](https://github.com/CryptoMF/frostybot-js/wiki/Installing-Frostybot)). 
+
+
+
+**Lightsail Console Tips**
+
+> - You can copy/paste commands from this documentation directly into the console, which is quite handy when having to enter particularly long commands.
+> 
+> - If you would prefer to use an SSH client (such as [PuTTy](https://www.putty.org/)), instead of the web console, you will need to download and convert your AWS keys. There is a guide on how to do this [here]([Connecting to your Linux instance from Windows using PuTTY - Amazon Elastic Compute Cloud](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/putty.html)).
+> 
+> - If you do not type anything in the console for a while, the console will automatically disconnect from the server. If this happens, simply reconnect to the console as you did previously by clicking on the console button. 
+> 
+> ![](https://i.imgur.com/9gqxpso.png)
+
+---
+
+Continue to [Installing Frostybot]([Installing Frostybot · CryptoMF/frostybot-js Wiki · GitHub](https://github.com/CryptoMF/frostybot-js/wiki/Installing-Frostybot))
