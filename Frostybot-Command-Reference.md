@@ -421,7 +421,7 @@ Close orders are used to reduce your position size or close it entirely.
 >   </tr>
 > </table>
 **Important Notes Regarding Close Orders**
-* A close order automatically takes the opposite side to your exissting position. If you are long, a close order will be a sell order. If you are short, a close order will be a buy order.
+* A close order automatically takes the opposite side to your existing position. If you are long, a close order will be a sell order. If you are short, a close order will be a buy order.
 * If you attempt a close order that is larger than your current position size, the position will be closed. The position will not flip between long and short.
 
 #### <a name="trade_sltp"></a>Stop Loss and Take Profit Orders
