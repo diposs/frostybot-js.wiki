@@ -565,6 +565,49 @@ Trailing stop orders are currently only supported on FTX. You can only place a t
 > </table>
 
 #### <a name="trade_cancel"></a>Cancelling Orders
+The cancel command is used for cancelling a specific order ID. A cancelall command is used for cancelling all open orders for a specific symbol.
+> <table>
+>   <tr>
+>     <th>Command</th>
+>     <th>Description</th>
+>     <th>Parameter</th>
+>     <th>Required</th>
+>     <th>Description</th>
+>   </tr>
+>   <tr>
+>     <td rowspan=4 valign="top" align="center">trade:cancel</td>
+>     <td rowspan=4 valign="top">Cancel a specific order ID</td>
+>   </tr>
+>   <tr>
+>     <td><b>stub</b></td>
+>     <td>Yes</td>
+>     <td>The account stub to use to connect to the exchange<br /><br /><b>Note:</b> If the stub is supplied in the command, such as <i>trade:&lt;stub&gt;:cancel</i>, then it is not required as a parameter</i></td>
+>   </tr>
+>   <tr>
+>     <td><b>symbol</b></td>
+>     <td>Yes</td>
+>     <td>The market symbol for the order you want to cancel</td>
+>   </tr>
+>   <tr>
+>     <td><b>id</b></td>
+>     <td>Yes</td>
+>     <td>The order ID of the order you would like to cancel.</li></ul></td>
+>   </tr>
+>   <tr>
+>     <td rowspan=3 valign="top" align="center">trade:cancelall</td>
+>     <td rowspan=3 valign="top">Cancel all open orders for a symbol</td>
+>   </tr>
+>   <tr>
+>     <td><b>stub</b></td>
+>     <td>Yes</td>
+>     <td>The account stub to use to connect to the exchange<br /><br /><b>Note:</b> If the stub is supplied in the command, such as <i>trade:&lt;stub&gt;:cancelall</i>, then it is not required as a parameter</i></td>
+>   </tr>
+>   <tr>
+>     <td><b>symbol</b></td>
+>     <td>Yes</td>
+>     <td>The market symbol for the orders you want to cancel</td>
+>   </tr>
+> </table>
 
 
 
