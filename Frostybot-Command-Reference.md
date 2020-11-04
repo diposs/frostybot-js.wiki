@@ -407,7 +407,7 @@ Close orders are used to reduce your position size or close it entirely.
 >   </tr>
 >   <tr>
 >     <td>size</td>
->     <td>Order size calculated in USD.<br /><ul><li><b>Absolute Size:</b> If size=500, then the current position will be reduce by $500</li><li><b>Percentage Sizing:</b> If size=15%, then the currennt position size will be reduced by 15%. If size=100% then the current position will be closed entirely.</li></ul></td>
+>     <td>Order size calculated in USD.<br /><ul><li><b>Absolute Size:</b> If size=500, then the current position will be reduced by $500</li><li><b>Percentage Sizing:</b> If size=15%, then the currennt position size will be reduced by 15%. If size=100% then the current position will be closed entirely.</li></ul></td>
 >   </tr>
 >   <tr>
 >     <td>price</td>
@@ -425,6 +425,108 @@ Close orders are used to reduce your position size or close it entirely.
 * If you attempt a close order that is larger than your current position size, the position will be closed. The position will not flip between long and short.
 
 #### <a name="trade_sltp"></a>Stop Loss and Take Profit Orders
+Stop loss and take profit orders can be made on their own if you already have an open position, or they can be used as part of a long or short order (OCO orders). When combining these parameters with a long or short order, the command is not required, only the trigger prices are required. 
+> <table>
+>   <tr>
+>     <th>Command</th>
+>     <th>Description</th>
+>     <th>Parameter</th>
+>     <th>Required</th>
+>     <th>Description</th>
+>   </tr>
+>   <tr>
+>     <td rowspan=12 valign="top" align="center">trade:stoploss</td>
+>     <td rowspan=12 valign="top">Create a stop loss order</td>
+>   </tr>
+>   <tr>
+>     <td><b>stub</b></td>
+>     <td>Yes</td>
+>     <td>The account stub to use to connect to the exchange<br /><br /><b>Note:</b> If the stub is supplied in the command, such as <i>trade:&lt;stub&gt;:close</i>, then it is not required as a parameter</i></td>
+>   </tr>
+>   <tr>
+>     <td><b>symbol</b></td>
+>     <td>Yes</td>
+>     <td>The market symbol you want to trade</td>
+>   </tr>
+>   <tr>
+>     <td>stopbase</td>
+>     <td rowspan=4>If none of these is provided, the current position size will be used</td>
+>     <td>Order size provided in the market's <i>base</i> currency. For example, if the symbol is ETH/BTC then this parameter would be the order size, measured in ETH</td>
+>   </tr>
+>   <tr>
+>     <td>stopquote</td>
+>     <td>Order size provided in the market's <i>quote</i> currency. For example, if the symbol is ETH/BTC then this parameter would be the order size, measured in BTC</td>
+>   </tr>
+>   <tr>
+>     <td>stopusd</td>
+>     <td>Order size provided in USD. For example, if the symbol is ETH/BTC then this parameter would be the order size, measured in USD. Frostybot will automatically use the BTC/USD or ETH/USD market information to calculate the order sizes.</td>
+>   </tr>
+>   <tr>
+>     <td>stopsize</td>
+>     <td>Order size calculated in USD.<br /><ul><li><b>Absolute Size:</b> If size=500, then the current position will be reduced by $500</li><li><b>Percentage Sizing:</b> If size=15%, then the currennt position size will be reduced by 15%. If size=100% then the current position will be closed entirely.</li></ul></td>
+>   </tr>
+>   <tr>
+>     <td>stoptrigger</td>
+>     <td>Yes</td>
+>     <td>The price at which you would like the order to trigger. If not provided, a market order will be executed at the current market price.<br />Price can be provided in a number of forms:<br /><ul><li><b>Absolute Value:</b> If stoptrigger=8000, and the symbol is BTC/USD, then the order will be triggered at $8000</li><li><b>Relative Value</b>: If stoptrigger=-0.5 and symbol=BTC/ETH, then the trigger will be 0.5 ETH <i>below</i> the current market price. If the price=+0.5 then the trigger will be 0.5 ETH <i>above</i> the current market price.</li><li><b>Relative Percentage:</b> If stoptrigger=-1%, then the trigger will be calculated at 1% <i>below</i> the current market price. If stoptrigger=+1%, then the trigger will be calculated at 1% <i>above</i> the current market price.</li></ul</td>
+>    </tr>
+>   <tr>
+>     <td>stopprice</td>
+>     <td>No</td>
+>     <td>The price at which you would like the order to execute. If not provided, a market order will be executed at the current market price.<br />Price can be provided in a number of forms:<br /><ul><li><b>Absolute Value:</b> If stopprice=8000, and the symbol is BTC/USD, then the order will be a limit order with a price of $8000</li><li><b>Relative Value</b>: If stopprice=-0.5 and symbol=BTC/ETH, then the price will be 0.5 ETH <i>below</i> the current market price. If the stopprice=+0.5 then the price will be 0.5 ETH <i>above</i> the current market price.</li><li><b>Relative Percentage:</b> If stopprice=-1%, then the price will be calculated at 1% <i>below</i> the current market price. If stopprice=+1%, then the price will be calculated at 1% <i>above</i> the current market price.</li></ul</td>
+>    </tr>
+>   <tr>
+>     <td>reduce</td>
+>     <td>No</td>
+>     <td>If reduce=true, the order will be submitted to the exchange as "Reduce Only"</td>
+>   </tr>
+>   <tr>
+>     <td rowspan=12 valign="top" align="center">trade:takeprofit</td>
+>     <td rowspan=12 valign="top">Create a take profit order</td>
+>   </tr>
+>   <tr>
+>     <td><b>stub</b></td>
+>     <td>Yes</td>
+>     <td>The account stub to use to connect to the exchange<br /><br /><b>Note:</b> If the stub is supplied in the command, such as <i>trade:&lt;stub&gt;:close</i>, then it is not required as a parameter</i></td>
+>   </tr>
+>   <tr>
+>     <td><b>symbol</b></td>
+>     <td>Yes</td>
+>     <td>The market symbol you want to trade</td>
+>   </tr>
+>   <tr>
+>     <td>profitbase</td>
+>     <td rowspan=4>If none of these is provided, the current position size will be used</td>
+>     <td>Order size provided in the market's <i>base</i> currency. For example, if the symbol is ETH/BTC then this parameter would be the order size, measured in ETH</td>
+>   </tr>
+>   <tr>
+>     <td>profitquote</td>
+>     <td>Order size provided in the market's <i>quote</i> currency. For example, if the symbol is ETH/BTC then this parameter would be the order size, measured in BTC</td>
+>   </tr>
+>   <tr>
+>     <td>profitusd</td>
+>     <td>Order size provided in USD. For example, if the symbol is ETH/BTC then this parameter would be the order size, measured in USD. Frostybot will automatically use the BTC/USD or ETH/USD market information to calculate the order sizes.</td>
+>   </tr>
+>   <tr>
+>     <td>profitsize</td>
+>     <td>Order size calculated in USD.<br /><ul><li><b>Absolute Size:</b> If size=500, then the current position will be reduced by $500</li><li><b>Percentage Sizing:</b> If size=15%, then the currennt position size will be reduced by 15%. If size=100% then the current position will be closed entirely.</li></ul></td>
+>   </tr>
+>   <tr>
+>     <td>profittrigger</td>
+>     <td>Yes</td>
+>     <td>The price at which you would like the order to trigger. If not provided, a market order will be executed at the current market price.<br />Price can be provided in a number of forms:<br /><ul><li><b>Absolute Value:</b> If profittrigger=8000, and the symbol is BTC/USD, then the order will be triggered at $8000</li><li><b>Relative Value</b>: If profittrigger=-0.5 and symbol=BTC/ETH, then the trigger will be 0.5 ETH <i>below</i> the current market price. If the price=+0.5 then the trigger will be 0.5 ETH <i>above</i> the current market price.</li><li><b>Relative Percentage:</b> If profittrigger=-1%, then the trigger will be calculated at 1% <i>below</i> the current market price. If profittrigger=+1%, then the trigger will be calculated at 1% <i>above</i> the current market price.</li></ul</td>
+>    </tr>
+>   <tr>
+>     <td>profitprice</td>
+>     <td>No</td>
+>     <td>The price at which you would like the order to execute. If not provided, the profittrigger price will be used.<br />Price can be provided in a number of forms:<br /><ul><li><b>Absolute Value:</b> If profitprice=8000, and the symbol is BTC/USD, then the order will be a limit order with a price of $8000</li><li><b>Relative Value</b>: If profitprice=-0.5 and symbol=BTC/ETH, then the price will be 0.5 ETH <i>below</i> the current market price. If the profitprice=+0.5 then the price will be 0.5 ETH <i>above</i> the current market price.</li><li><b>Relative Percentage:</b> If stopprice=-1%, then the price will be calculated at 1% <i>below</i> the current market price. If profitprice=+1%, then the price will be calculated at 1% <i>above</i> the current market price.</li></ul</td>
+>    </tr>
+>   <tr>
+>     <td>reduce</td>
+>     <td>No</td>
+>     <td>If reduce=true, the order will be submitted to the exchange as "Reduce Only"</td>
+>   </tr>
+> </table>
 
 #### <a name="trade_ts"></a>Trailing Stop Orders (FTX Only)
 
