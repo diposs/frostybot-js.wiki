@@ -466,8 +466,8 @@ Stop loss and take profit orders can be made on their own if you already have an
 >     <td>Order size calculated in USD.<br /><ul><li><b>Absolute Size:</b> If size=500, then the current position will be reduced by $500</li><li><b>Percentage Sizing:</b> If size=15%, then the currennt position size will be reduced by 15%. If size=100% then the current position will be closed entirely.</li></ul></td>
 >   </tr>
 >   <tr>
->     <td>stoptrigger</td>
->     <td>Yes</td>
+>     <td><b>stoptrigger</b></td>
+>     <td><b>Yes</b></td>
 >     <td>The price at which you would like the order to trigger. If not provided, a market order will be executed at the current market price.<br />Price can be provided in a number of forms:<br /><ul><li><b>Absolute Value:</b> If stoptrigger=8000, and the symbol is BTC/USD, then the order will be triggered at $8000</li><li><b>Relative Value</b>: If stoptrigger=-0.5 and symbol=BTC/ETH, then the trigger will be 0.5 ETH <i>below</i> the current market price. If the price=+0.5 then the trigger will be 0.5 ETH <i>above</i> the current market price.</li><li><b>Relative Percentage:</b> If stoptrigger=-1%, then the trigger will be calculated at 1% <i>below</i> the current market price. If stoptrigger=+1%, then the trigger will be calculated at 1% <i>above</i> the current market price.</li></ul</td>
 >    </tr>
 >   <tr>
@@ -512,8 +512,8 @@ Stop loss and take profit orders can be made on their own if you already have an
 >     <td>Order size calculated in USD.<br /><ul><li><b>Absolute Size:</b> If size=500, then the current position will be reduced by $500</li><li><b>Percentage Sizing:</b> If size=15%, then the currennt position size will be reduced by 15%. If size=100% then the current position will be closed entirely.</li></ul></td>
 >   </tr>
 >   <tr>
->     <td>profittrigger</td>
->     <td>Yes</td>
+>     <td><b>profittrigger</b></td>
+>     <td><b>Yes</b></td>
 >     <td>The price at which you would like the order to trigger. If not provided, a market order will be executed at the current market price.<br />Price can be provided in a number of forms:<br /><ul><li><b>Absolute Value:</b> If profittrigger=8000, and the symbol is BTC/USD, then the order will be triggered at $8000</li><li><b>Relative Value</b>: If profittrigger=-0.5 and symbol=BTC/ETH, then the trigger will be 0.5 ETH <i>below</i> the current market price. If the price=+0.5 then the trigger will be 0.5 ETH <i>above</i> the current market price.</li><li><b>Relative Percentage:</b> If profittrigger=-1%, then the trigger will be calculated at 1% <i>below</i> the current market price. If profittrigger=+1%, then the trigger will be calculated at 1% <i>above</i> the current market price.</li></ul</td>
 >    </tr>
 >   <tr>
