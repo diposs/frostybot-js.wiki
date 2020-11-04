@@ -156,7 +156,7 @@ These commands in the <i>trade</i> module are used for obtaining information fro
 > </table>
 
 #### <a name="info_positions"></a>Open Positions 
-Note: Non-stablecoin spot balances will also be shown as emulated positions. This is to allow the Frostybot trade logic to work on these balances as well. For example, if you wanted to sell all your spot ETH for USD, you could use 
+Note: Non-stablecoin spot balances will also be shown as emulated positions. This is to allow the Frostybot trade logic to work on these balances as well. For example, if you wanted to sell all your spot ETH for USD, you could use:
 `frostybot trade:<stub>:close symbol=ETH/USD.`
 > <table>
 >   <tr>
