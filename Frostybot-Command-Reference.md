@@ -686,7 +686,7 @@ These commands in the <i>whitelist</i> module are used for managing the IP acces
 >    </tr>
 >   <tr>
 >     <td>whitelist:disable</td>
->     <td>Globally disable whitelist verification</td>
+>     <td>Globally disable whitelist verification (Not recommended)</td>
 >     <td>&nbsp;</td>
 >     <td>&nbsp;</td>
 >     <td>&nbsp;</td>
