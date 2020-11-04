@@ -54,7 +54,7 @@ These commands in the <i>accounts</i> module are used for managing the exchange 
 >    <tr>
 >     <td><b>exchange</b></td>
 >     <td>Yes</td>
->     <td>The exchange to connect to. Can be one of <i>"ftx"</i>, <i>"deribit"</i>, <i>"binance"</i>, or <i>"bitmex"</i></td>
+>     <td>The exchange to connect to. Only <i>"ftx"</i> is currently supported</td>
 >    </tr>
 >    <tr>
 >     <td><b>apikey</b></td>
@@ -71,11 +71,11 @@ These commands in the <i>accounts</i> module are used for managing the exchange 
 >     <td>No</td>
 >     <td>An optional informative description for this exchange</td>
 >    </tr>
->    <tr>
+>    <!-- tr>
 >     <td>type</td>
 >     <td>Only for Binance</td>
 >     <td>When exchange=binance, then this paramter must be provided to tell Frostybot which Binance exchange to connect to. Must be one of <i>"spot"</i> or <i>"futures"</i></td>
->    </tr>
+>    </tr -->
 >   <tr>
 >     <td>accounts:get</td>
 >     <td>Retrieve an account from Frostybot. <br /><i>Note: The API key and secret are redacted for security reasons.</i></td>
@@ -156,7 +156,8 @@ These commands in the <i>trade</i> module are used for obtaining information fro
 > </table>
 
 #### <a name="info_positions"></a>Open Positions 
-Note: Non-stablecoin spot balances will also be shown as emulated positions. This is to allow the Frostybot trade logic to work on these balances as well. For example, if you wanted to sell all your spot ETH for USD, you could use frostybot trade:<stub>:close symbol=ETH/USD.
+Note: Non-stablecoin spot balances will also be shown as emulated positions. This is to allow the Frostybot trade logic to work on these balances as well. For example, if you wanted to sell all your spot ETH for USD, you could use 
+`frostybot trade:<stub>:close symbol=ETH/USD.`
 > <table>
 >   <tr>
 >     <th>Command</th>
