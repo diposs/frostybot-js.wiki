@@ -695,8 +695,68 @@ These commands in the <i>whitelist</i> module are used for managing the IP acces
 
 ### <a name="symbolmap"></a>Symbol Mappings
 
+These commands in the <i>symbolmap</i> module are used for managing custom mappings to exchange symbols. For example, you could map BTCPERPETUAL to BTC-PERP on FTX and then use BTCPERPETUAL in future commands. A special symbol mapping called <i>default</i> can be used to map commands to an exchange symbol when the symbol command is not used.
+
+> <table>
+>   <tr>
+>     <th>Command</th>
+>     <th>Description</th>
+>     <th>Parameter</th>
+>     <th>Required</th>
+>     <th>Description</th>
+>   </tr>
+>   <tr>
+>     <td rowspan=4>symbolmap:add</td>
+>     <td rowspan=4>Add a symbol mapping for an exchange</td>
+>    </tr>
+>    <tr>
+>     <td><b>exchange<b/></td>
+>     <td>Yes</td>
+>     <td>The exchange you would like to use the symbol mapping on, for example ftx.</td>
+>    </tr>
+>    <tr>
+>     <td><b>symbol</b></td>
+>     <td>Yes</td>
+>     <td>The custom symbol you would like to map. If you set this to <i>default</i> then this mapping will be used for all future commands if you do not include the symbol parameter.</td>
+>    </tr>
+>    <tr>
+>     <td><b>mapping</b></td>
+>     <td>Yes</td>
+>     <td>The exchange symbol you would like to map you custom symbol to</td>
+>    </tr>
+>   <tr>
+>     <td rowspan=3>symbolmap:get</td>
+>     <td rowspan=3>Get the symbol mappings for an exchange</td>
+>    </tr>
+>    <tr>
+>     <td><b>exchange<b/></td>
+>     <td>Yes</td>
+>     <td>The exchange you would like to use the symbol mapping on, for example ftx.</td>
+>    </tr>
+>    <tr>
+>     <td>symbol</td>
+>     <td>No</td>
+>     <td>An optional paramter to use if you would like to retrieve the symbol mapping for a specific existing custom symbol</td>
+>    </tr>
+>   <tr>
+>     <td rowspan=3>symbolmap:delete</td>
+>     <td rowspan=3>Delete a symbol mapping for an exchange</td>
+>    </tr>
+>    <tr>
+>     <td><b>exchange<b/></td>
+>     <td>Yes</td>
+>     <td>The exchange for which you would like to delete a symbol mapping, for example ftx.</td>
+>    </tr>
+>    <tr>
+>     <td><b>symbol</b></td>
+>     <td>Yes</td>
+>     <td>The custom symbol mapping you would like to delete.</td>
+>    </tr>
+> </table>
+
 ### <a name="notifications"></a>Notifications
 
+Notifications are currently not supported. This feature will be added soon.
 
 
 
