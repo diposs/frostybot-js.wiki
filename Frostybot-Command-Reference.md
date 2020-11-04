@@ -307,8 +307,8 @@ The parameters for Buy and Sell commands are identical. The only difference is t
 >     <th>Description</th>
 >   </tr>
 >   <tr>
->     <td rowspan=12 valign="top" align="center">trade:buy <i>or</i> trade:sell</td>
->     <td rowspan=12 valign="top">Execute a buy or sell orders using the order size provided.</td>
+>     <td rowspan=11 valign="top" align="center">trade:buy <i>or</i> trade:sell</td>
+>     <td rowspan=11 valign="top">Execute a buy or sell orders using the order size provided.</td>
 >   </tr>
 >   <tr>
 >     <td><b>stub</b></td>
