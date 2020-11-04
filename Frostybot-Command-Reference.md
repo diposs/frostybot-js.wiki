@@ -379,8 +379,8 @@ Close orders are used to reduce your position size or close it entirely.
 >     <th>Description</th>
 >   </tr>
 >   <tr>
->     <td rowspan=12 valign="top" align="center">trade:close</td>
->     <td rowspan=12 valign="top">Reduce position size or close it entirely.</td>
+>     <td rowspan=9 valign="top" align="center">trade:close</td>
+>     <td rowspan=9 valign="top">Reduce position size or close it entirely.</td>
 >   </tr>
 >   <tr>
 >     <td><b>stub</b></td>
