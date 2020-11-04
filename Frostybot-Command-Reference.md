@@ -628,7 +628,7 @@ Generally speaking, the cache will manage itself. Only use these commands when y
 >   </tr>
 >   <tr>
 >     <td align="center">cache:stats</td>
->     <td>Get the current cache hit stats.</td>
+>     <td>Get the current cache stats</td>
 >     <td>&nbsp;</td>
 >     <td>&nbsp;</td>
 >     <td>&nbsp;</td>
@@ -636,6 +636,48 @@ Generally speaking, the cache will manage itself. Only use these commands when y
 > </table>
 
 ### <a name="whitelist"></a>Whitelist
+
+These commands in the <i>whitelist</i> module are used for managing the IP access control in Frostybot
+
+> <table>
+>   <tr>
+>     <th>Command</th>
+>     <th>Description</th>
+>     <th>Parameter</th>
+>     <th>Required</th>
+>     <th>Description</th>
+>   </tr>
+>   <tr>
+>     <td rowspan=3 valign=top>whitelist:add</td>
+>     <td rowspan=3 valign=top>Add a new IP address to the whitelist</td>
+>    </tr>
+>    <tr>
+>     <td><b>ip<b/></td>
+>     <td>Yes</td>
+>     <td>The IP adress to add to the whitelist</td>
+>    </tr>
+>    <tr>
+>     <td>description</td>
+>     <td>No</td>
+>     <td>An optional description for the whitelist entry</td>
+>    </tr>
+>   <tr>
+>     <td rowspan=2 valign=top>whitelist:get</td>
+>     <td rowspan=2 valign=top>Retrieve one or all of the entries in the whitelist</td>
+>    </tr>
+>    <tr>
+>     <td>ip</td>
+>     <td>No</td>
+>     <td>An optional parameter to use if you would like to retrieve the whitelist entry for a specific IP adddress.</td>
+>    </tr>
+>   <tr>
+>     <td>whitelist:delete</td>
+>     <td>Delete an IP address from the whitelist</td>
+>     <td><b>ip<b/></td>
+>     <td>Yes</td>
+>     <td>The IP adress to delete from the whitelist</td>
+>    </tr>
+> </table>
 
 ### <a name="symbolmap"></a>Symbol Mappings
 
