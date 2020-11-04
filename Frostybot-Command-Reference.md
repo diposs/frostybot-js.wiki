@@ -435,8 +435,8 @@ Stop loss and take profit orders can be made on their own if you already have an
 >     <th>Description</th>
 >   </tr>
 >   <tr>
->     <td rowspan=12 valign="top" align="center">trade:stoploss</td>
->     <td rowspan=12 valign="top">Create a stop loss order</td>
+>     <td rowspan=10 valign="top" align="center">trade:stoploss</td>
+>     <td rowspan=10 valign="top">Create a stop loss order</td>
 >   </tr>
 >   <tr>
 >     <td><b>stub</b></td>
@@ -481,8 +481,8 @@ Stop loss and take profit orders can be made on their own if you already have an
 >     <td>If reduce=true, the order will be submitted to the exchange as "Reduce Only"</td>
 >   </tr>
 >   <tr>
->     <td rowspan=12 valign="top" align="center">trade:takeprofit</td>
->     <td rowspan=12 valign="top">Create a take profit order</td>
+>     <td rowspan=10 valign="top" align="center">trade:takeprofit</td>
+>     <td rowspan=10 valign="top">Create a take profit order</td>
 >   </tr>
 >   <tr>
 >     <td><b>stub</b></td>
