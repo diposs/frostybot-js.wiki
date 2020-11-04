@@ -758,5 +758,6 @@ These commands in the <i>symbolmap</i> module are used for managing custom mappi
 
 Notifications are currently not supported. This feature will be added soon.
 
+---
 
 
