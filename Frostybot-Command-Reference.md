@@ -539,8 +539,8 @@ Trailing stop orders are currently only supported on FTX. You can only place a t
 >     <th>Description</th>
 >   </tr>
 >   <tr>
->     <td rowspan=4 valign="top" align="center">trade:trailstop</td>
->     <td rowspan=4 valign="top">Create a trailing stop order.</td>
+>     <td rowspan=5 valign="top" align="center">trade:trailstop</td>
+>     <td rowspan=5 valign="top">Create a trailing stop order.</td>
 >   </tr>
 >   <tr>
 >     <td><b>stub</b></td>
