@@ -441,7 +441,7 @@ Stop loss and take profit orders can be made on their own if you already have an
 >   <tr>
 >     <td><b>stub</b></td>
 >     <td>Yes</td>
->     <td>The account stub to use to connect to the exchange<br /><br /><b>Note:</b> If the stub is supplied in the command, such as <i>trade:&lt;stub&gt;:close</i>, then it is not required as a parameter</i></td>
+>     <td>The account stub to use to connect to the exchange<br /><br /><b>Note:</b> If the stub is supplied in the command, such as <i>trade:&lt;stub&gt;:stoploss</i>, then it is not required as a parameter</i></td>
 >   </tr>
 >   <tr>
 >     <td><b>symbol</b></td>
@@ -467,7 +467,7 @@ Stop loss and take profit orders can be made on their own if you already have an
 >   </tr>
 >   <tr>
 >     <td><b>stoptrigger</b></td>
->     <td><b>Yes</b></td>
+>     <td>Yes</td>
 >     <td>The price at which you would like the order to trigger. If not provided, a market order will be executed at the current market price.<br />Price can be provided in a number of forms:<br /><ul><li><b>Absolute Value:</b> If stoptrigger=8000, and the symbol is BTC/USD, then the order will be triggered at $8000</li><li><b>Relative Value</b>: If stoptrigger=-0.5 and symbol=BTC/ETH, then the trigger will be 0.5 ETH <i>below</i> the current market price. If the price=+0.5 then the trigger will be 0.5 ETH <i>above</i> the current market price.</li><li><b>Relative Percentage:</b> If stoptrigger=-1%, then the trigger will be calculated at 1% <i>below</i> the current market price. If stoptrigger=+1%, then the trigger will be calculated at 1% <i>above</i> the current market price.</li></ul</td>
 >    </tr>
 >   <tr>
@@ -487,7 +487,7 @@ Stop loss and take profit orders can be made on their own if you already have an
 >   <tr>
 >     <td><b>stub</b></td>
 >     <td>Yes</td>
->     <td>The account stub to use to connect to the exchange<br /><br /><b>Note:</b> If the stub is supplied in the command, such as <i>trade:&lt;stub&gt;:close</i>, then it is not required as a parameter</i></td>
+>     <td>The account stub to use to connect to the exchange<br /><br /><b>Note:</b> If the stub is supplied in the command, such as <i>trade:&lt;stub&gt;:takeprofit</i>, then it is not required as a parameter</i></td>
 >   </tr>
 >   <tr>
 >     <td><b>symbol</b></td>
@@ -513,7 +513,7 @@ Stop loss and take profit orders can be made on their own if you already have an
 >   </tr>
 >   <tr>
 >     <td><b>profittrigger</b></td>
->     <td><b>Yes</b></td>
+>     <td>Yes</td>
 >     <td>The price at which you would like the order to trigger. If not provided, a market order will be executed at the current market price.<br />Price can be provided in a number of forms:<br /><ul><li><b>Absolute Value:</b> If profittrigger=8000, and the symbol is BTC/USD, then the order will be triggered at $8000</li><li><b>Relative Value</b>: If profittrigger=-0.5 and symbol=BTC/ETH, then the trigger will be 0.5 ETH <i>below</i> the current market price. If the price=+0.5 then the trigger will be 0.5 ETH <i>above</i> the current market price.</li><li><b>Relative Percentage:</b> If profittrigger=-1%, then the trigger will be calculated at 1% <i>below</i> the current market price. If profittrigger=+1%, then the trigger will be calculated at 1% <i>above</i> the current market price.</li></ul</td>
 >    </tr>
 >   <tr>
@@ -529,6 +529,40 @@ Stop loss and take profit orders can be made on their own if you already have an
 > </table>
 
 #### <a name="trade_ts"></a>Trailing Stop Orders (FTX Only)
+Trailing stop orders are currently only supported on FTX. You can only place a trailing stop order is you currently have an open position. Trailing stop orders cannot be included as part of a long or short order as with stop loss and take profit orders.
+> <table>
+>   <tr>
+>     <th>Command</th>
+>     <th>Description</th>
+>     <th>Parameter</th>
+>     <th>Required</th>
+>     <th>Description</th>
+>   </tr>
+>   <tr>
+>     <td rowspan=9 valign="top" align="center">trade:trailstop</td>
+>     <td rowspan=9 valign="top">Create a trailing stop order.</td>
+>   </tr>
+>   <tr>
+>     <td><b>stub</b></td>
+>     <td>Yes</td>
+>     <td>The account stub to use to connect to the exchange<br /><br /><b>Note:</b> If the stub is supplied in the command, such as <i>trade:&lt;stub&gt;:trailstop</i>, then it is not required as a parameter</i></td>
+>   </tr>
+>   <tr>
+>     <td><b>symbol</b></td>
+>     <td>Yes</td>
+>     <td>The market symbol you want to trade</td>
+>   </tr>
+>   <tr>
+>     <td>trailstop</td>
+>     <td>Yes</td>
+>     <td>The distance you would like the trailing stop to trail the current market price. Can be provided in relative absolute or relative percentage forms:<br /><ul><li><b>Relative Absolute: </b>If trailstop=-50 then the trailing stop will trail at 50 below the current price (for trailing stop on long positions). If trailstop=+50 then the trailing stop will trail at 50 above the current price (for trailing stop on short positions).</li><li><b>Relative Percentage: </b>If trailstop=-5% then the trailing stop will trail at 5% below the current price (for trailing stop on long positions). If trailstop=+5% then the trailing stop will trail at 5% above the current price (for trailing stop on short positions).</li></ul></td>
+>   </tr>
+>   <tr>
+>     <td>reduce</td>
+>     <td>No</td>
+>     <td>If reduce=true, the order will be submitted to the exchange as "Reduce Only"</td>
+>   </tr>
+> </table>
 
 #### <a name="trade_cancel"></a>Cancelling Orders
 
