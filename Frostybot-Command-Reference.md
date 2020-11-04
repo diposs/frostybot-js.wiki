@@ -609,10 +609,31 @@ The cancel command is used for cancelling a specific order ID. A cancelall comma
 >   </tr>
 > </table>
 
-
-
-
 ### <a name="cache"></a>Cache Management
+Generally speaking, the cache will manage itself. Only use these commands when you wish to troubleshoot an issue.
+> <table>
+>   <tr>
+>     <th>Command</th>
+>     <th>Description</th>
+>     <th>Parameter</th>
+>     <th>Required</th>
+>     <th>Description</th>
+>   </tr>
+>   <tr>
+>     <td align="center">cache:flush</td>
+>     <td>Flush the cache</td>
+>     <td><b>days</b></td>
+>     <td>No</td>
+>     <td>The amount of days of cache information you wish to keep. If not provided the entire cache will be cleared.</td>
+>   </tr>
+>   <tr>
+>     <td align="center">cache:stats</td>
+>     <td>Get the current cache hit stats.</td>
+>     <td>&nbsp;</td>
+>     <td>&nbsp;</td>
+>     <td>&nbsp;</td>
+>   </tr>
+> </table>
 
 ### <a name="whitelist"></a>Whitelist
 
