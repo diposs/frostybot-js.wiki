@@ -539,8 +539,8 @@ Trailing stop orders are currently only supported on FTX. You can only place a t
 >     <th>Description</th>
 >   </tr>
 >   <tr>
->     <td rowspan=9 valign="top" align="center">trade:trailstop</td>
->     <td rowspan=9 valign="top">Create a trailing stop order.</td>
+>     <td rowspan=4 valign="top" align="center">trade:trailstop</td>
+>     <td rowspan=4 valign="top">Create a trailing stop order.</td>
 >   </tr>
 >   <tr>
 >     <td><b>stub</b></td>
@@ -553,7 +553,7 @@ Trailing stop orders are currently only supported on FTX. You can only place a t
 >     <td>The market symbol you want to trade</td>
 >   </tr>
 >   <tr>
->     <td>trailstop</td>
+>     <td><b>trailstop</b></td>
 >     <td>Yes</td>
 >     <td>The distance you would like the trailing stop to trail the current market price. Can be provided in relative absolute or relative percentage forms:<br /><ul><li><b>Relative Absolute: </b>If trailstop=-50 then the trailing stop will trail at 50 below the current price (for trailing stop on long positions). If trailstop=+50 then the trailing stop will trail at 50 above the current price (for trailing stop on short positions).</li><li><b>Relative Percentage: </b>If trailstop=-5% then the trailing stop will trail at 5% below the current price (for trailing stop on long positions). If trailstop=+5% then the trailing stop will trail at 5% above the current price (for trailing stop on short positions).</li></ul></td>
 >   </tr>
