@@ -19,3 +19,5 @@ We'll admit, this question is not asked frequently. Donations are entirely optio
 > * **BTC:** 3QV4xXXDSAXm31kLZHRFrznoS7Qv8BWAri
 > * **ETH:** 0xBd6E3c74024B021b5c94eEF8EB8e5bEEF04b57aD
 > * **LTC:** ML7A2xDMegLMPd8VqHCJyAG21U981boA5F
+
+***
