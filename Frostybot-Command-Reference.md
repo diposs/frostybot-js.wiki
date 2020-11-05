@@ -43,8 +43,8 @@ These commands in the <i>accounts</i> module are used for managing the exchange 
 >     <th>Description</th>
 >   </tr>
 >   <tr>
->     <td rowspan=7 valign=top>accounts:add</td>
->     <td rowspan=7 valign=top>Add a new account stub to Frostybot</td>
+>     <td rowspan=6 valign=top>accounts:add</td>
+>     <td rowspan=6 valign=top>Add a new account stub to Frostybot</td>
 >    </tr>
 >    <tr>
 >     <td><b>stub<b/></td>
