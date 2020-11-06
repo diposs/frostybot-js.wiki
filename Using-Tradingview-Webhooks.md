@@ -9,7 +9,7 @@
 > * A target URL (which website must be notified about the event)
 > * A payload (What data must be sent along with the alert)
 > 
-> Frostybot listens on the URL http://<your static ip>/frostybot for incoming webhooks, and executes the commands it receives at this URL. Similarly, Frostybot uses webhooks to send notifications to Pushover, Telegram or Discord if you configure these notifications. Basically webhooks are a commonly used way that websites communicate with each other.
+> Frostybot listens on the URL http://\<your static ip\>/frostybot for incoming webhooks, and executes the commands it receives at this URL. Similarly, Frostybot uses webhooks to send notifications to Pushover, Telegram or Discord if you configure these notifications. Basically webhooks are a commonly used way that websites communicate with each other.
 
 #### TradingView Webhook Example
 > In TradingView you can specify a webhook URL on an alert. When the alert is triggered, Tradingview contacts the URL and sends it all the data in the alert's message box. Using these alert webhooks, Frostybot can receive commands from Tradingview to execute on the exchange when the alert is triggered in TradingView. Here is a screenshot of an example webhook configuration:
@@ -19,7 +19,7 @@
 > There are some things to take note of in the TradingView alert:
 > * The Webhook URL consists of your static IP address (the one you configured on Lightsail), as well as the /frostybot endpoint path, which is Frostybots webhook listener. So the URL you enter here should be:
 > ```
-> http://\<your static ip\>/frostybot
+> http://<your static ip>/frostybot
 > ```
 > * The alert message box in this example contains 2 commands. The first command will cancel any existing open orders on BTC-PERP, and the second command will create a market long order for $100 of BTC-PERP. Each command **must** be on a new line in the message box _(Note: the size=100 parameter in the screenshot is actually on the second line, but has been wrapped due to the command not fitting on a single line)_
 > * When using webhook commands, it is not necessary to add _frostybot_ in front of each command as you do on the CLI, because this is implied by using /frostybot in the webhook URL.
