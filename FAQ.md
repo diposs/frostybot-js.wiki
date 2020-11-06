@@ -7,9 +7,9 @@ If a question exists in here, please do not ask it again. The answer is right he
 
 #### When will exchange X be supported?
 
-> Currently only FTX, Deribit and Binance (Spot and Futures) are supported. We have plans to add Bitmex, Bybit, Huobi and Okex. The exact date that these will be implemented in unknown, since it fully depends on the availability of the developers. We will get round to it in time and update this documentation when new exchanges become supported.
+> Currently only FTX, Deribit and Binance (Spot and Futures) are supported. We have plans to add Bitmex, Bybit, Huobi and Okex. The exact date that these will be implemented is unknown, since it fully depends on the availability of the developers. We will get round to it in time and update this documentation when new exchanges become supported.
 
-#### Please add support for Exchange X
+#### Please add support for exchange X
 
 > If exchange X is not on the list in the question above, then support will only be added after all those exchanges have support.
 
