@@ -43,8 +43,8 @@ These commands in the <i>accounts</i> module are used for managing the exchange 
 >     <th>Description</th>
 >   </tr>
 >   <tr>
->     <td rowspan=6 valign=top>accounts:add</td>
->     <td rowspan=6 valign=top>Add a new account stub to Frostybot</td>
+>     <td rowspan=7 valign=top>accounts:add</td>
+>     <td rowspan=7 valign=top>Add a new account stub to Frostybot</td>
 >    </tr>
 >    <tr>
 >     <td><b>stub<b/></td>
@@ -54,7 +54,7 @@ These commands in the <i>accounts</i> module are used for managing the exchange 
 >    <tr>
 >     <td><b>exchange</b></td>
 >     <td>Yes</td>
->     <td>The exchange to connect to. Only <i>"ftx"</i> and <i>"deribit"</i> are currently supported</td>
+>     <td>The exchange to connect to. Only <i>"ftx"</i>, <i>"binance"</i> and <i>"deribit"</i> are currently supported</td>
 >    </tr>
 >    <tr>
 >     <td><b>apikey</b></td>
@@ -71,11 +71,11 @@ These commands in the <i>accounts</i> module are used for managing the exchange 
 >     <td>No</td>
 >     <td>An optional informative description for this exchange</td>
 >    </tr>
->    <!-- tr>
+>    <tr>
 >     <td>type</td>
 >     <td>Only for Binance</td>
 >     <td>When exchange=binance, then this paramter must be provided to tell Frostybot which Binance exchange to connect to. Must be one of <i>"spot"</i> or <i>"futures"</i></td>
->    </tr -->
+>    </tr>
 >   <tr>
 >     <td>accounts:get</td>
 >     <td>Retrieve an account from Frostybot. <br /><i>Note: The API key and secret are redacted for security reasons.</i></td>
