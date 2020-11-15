@@ -54,7 +54,7 @@ These commands in the <i>accounts</i> module are used for managing the exchange 
 >    <tr>
 >     <td><b>exchange</b></td>
 >     <td>Yes</td>
->     <td>The exchange to connect to. Only <i>"ftx"</i>, <i>"binance"</i> and <i>"deribit"</i> are currently supported</td>
+>     <td>The exchange to connect to. Only <i>"ftx"</i>, <i>"binance"</i>, <i>"bitmex"</i> and <i>"deribit"</i> are currently supported</td>
 >    </tr>
 >    <tr>
 >     <td><b>apikey</b></td>
