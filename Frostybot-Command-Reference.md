@@ -735,7 +735,7 @@ These commands in the <i>symbolmap</i> module are used for managing custom mappi
 >    <tr>
 >     <td><b>exchange<b/></td>
 >     <td>Yes</td>
->     <td>The exchange you would like to use the symbol mapping on, for example ftx.</td>
+>     <td>The exchange you would like to use the symbol mapping on, for example ftx, bitmex, deribit or binance.</td>
 >    </tr>
 >    <tr>
 >     <td>symbol</td>
