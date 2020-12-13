@@ -12,7 +12,7 @@
 ### *(Alternative)* Use Docker:
 If you would prefer to use Docker, the latest Frostybot-JS can be found at **frostyio/frostybot-js:latest**
 
-### *(Alternative)* Use Azure:
+### *(Alternative)* Use Azure (Easiest Method):
 If you would like to use Azure, click the Deploy to Azure button below to easily deploy the Docker container to your Azure account. This is by far the easiest way to deploy Frostybot.
 
 [![Deploy to Azure](https://aka.ms/deploytoazurebutton)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FCryptoMF%2Ffrostybot-js%2Fstable%2Fdeploy-azure.json)
