@@ -23,7 +23,7 @@ Because Frostybot can be connected to multiple exchanges and subaccounts, it is 
 
 To configure the API key on Frostybot, use this command syntax:
 
-    frostybot accounts:add stub=<stubexchange=ftx apikey="<apikey>" secret="<secret>" subaccount="<FTX subaccount>"
+    frostybot accounts:add stub=<stub> exchange=ftx apikey="<apikey>" secret="<secret>" subaccount="<FTX subaccount>"
 
 So, to use the API keys that we created earlier as an example, the command would be like this:
 
