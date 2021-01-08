@@ -613,6 +613,42 @@ The cancel command is used for cancelling a specific order ID. A cancelall comma
 >   </tr>
 > </table>
 
+#### <a name="trade_leverage"></a>Margin Type and Leverage (Binance Futures Only)
+The leverage command can be used to set the margin type and initial leverage for positions on a specific symbol. This command is only supported on Binance Futures.
+> <table>
+>   <tr>
+>     <th>Command</th>
+>     <th>Description</th>
+>     <th>Parameter</th>
+>     <th>Required</th>
+>     <th>Description</th>
+>   </tr>
+>   <tr>
+>     <td rowspan=5 valign="top" align="center">trade:leverage</td>
+>     <td rowspan=5 valign="top">Set margin type and initial leverage</td>
+>   </tr>
+>   <tr>
+>     <td><b>stub</b></td>
+>     <td>Yes</td>
+>     <td>The account stub to use to connect to the exchange<br /><br /><b>Note:</b> If the stub is supplied in the command, such as <i>trade:&lt;stub&gt;:leverage</i>, then it is not required as a parameter</i></td>
+>   </tr>
+>   <tr>
+>     <td><b>symbol</b></td>
+>     <td>Yes</td>
+>     <td>The market symbol for which you wish to set the margin type and leverage</td>
+>   </tr>
+>   <tr>
+>     <td><b>type</b></td>
+>     <td>Yes</td>
+>     <td>The margin type you would like to use (cross or isolated)</td>
+>   </tr>
+>   <tr>
+>     <td><b>leverage</b></td>
+>     <td>No (Default 20x)</td>
+>     <td>The initial leverage you would like to use for positions on this symbol (1-125)</td>
+>   </tr>
+> </table>
+
 ### <a name="cache"></a>Cache Management
 Generally speaking, the cache will manage itself. Only use these commands when you wish to troubleshoot an issue.
 > <table>
