@@ -31,6 +31,7 @@
   * [Stop Loss & Take Profit](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#trade_sltp)
   * [Trailing Stop Orders](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#trade_ts)
   * [Cancelling Orders](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#trade_cancel)
+  * [Margin Type & Leverage](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#trade_leverage)
 * [Cache Management](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#cache)
 * [Whitelist](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#whitelist)
 * [Symbol Mappings](https://github.com/CryptoMF/frostybot-js/wiki/Frostybot-Command-Reference#symbolmap)
