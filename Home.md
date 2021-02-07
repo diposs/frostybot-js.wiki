@@ -1,4 +1,4 @@
-![logo](https://i.imgur.com/sdvNN7T.png "#FrostyBot")
+![logo](https://i.imgur.com/erwsVFZ.png "#FrostyBot")
 
 #### **Welcome to the frostybot-js Documentation Wiki**
 
