@@ -40,5 +40,17 @@ If you would like to update your Frostybot server with the latest bug fixes and 
 frostybot upgrade
 ```
 
+#### Enabling the GUI
+
+If you would like to use the Web GUI to configure your API keys and other settings, you first need to enable it form the commnandline using this command:
+
+```
+frostybot gui:enable email=<your email> password=<your password>
+```
+
+You will then be able to browse to http://<your bot IP> and login using the email address and password you set using the command above.
+![](https://camo.githubusercontent.com/a403b4f5a152ad12eb417d677a067b6559eb30e1a481564e19f916e42e6b6117/68747470733a2f2f692e696d6775722e636f6d2f6741595477514d2e706e67)
+
+
 ---
 Continue to [Using the Command Line Interface (CLI)](https://github.com/CryptoMF/frostybot-js/wiki/Using-the-CLI)
