@@ -33,7 +33,8 @@ So, to use the API keys that we created earlier as an example, the command would
 * The _subaccount_ parameter is only required when using a subaccount on FTX and is case-sensitive and must **exactly** match whatever the subaccount name is in FTX. The subaccount parameter is not required for other exchanges. If you are using FTX and want to link your main account to Frostybot, then leave out the subaccount parameter entirely.
 * When adding a Binance account (Spot, Margin, USDT Futures or Coin-M Futures), the exchange must be "binance" and an additional "type" parameter must be provided for spot, margin, futures or coinm respectively. For example: 
 
-    frostybot accounts:add stub=mybinanceacc exchange=binance type=futures)
+    frostybot accounts:add stub=mybinanceacc exchange=binance type=futures
+
 * When adding BinanceUS, the exchange must be "binanceus" and no type parameter must be supplied.
 * When adding a new account in Frostybot, the API key and secret will be automatically tested to ensure that they are able to access the exchange.
 
